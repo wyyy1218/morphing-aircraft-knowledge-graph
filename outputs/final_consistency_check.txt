@@ -1,0 +1,20 @@
+[PASS] 存在 outputs/entities_final.csv
+[PASS] 存在 outputs/relations_final.csv
+[PASS] 存在 outputs/neo4j_nodes.csv
+[PASS] 存在 outputs/neo4j_relationships.csv
+[PASS] 关系端点均存在于最终实体表
+[PASS] 关系类型均在配置允许集合内
+[PASS] 实体类型均在配置允许集合内
+[PASS] 关系证据句非空全覆盖（是）
+[PASS] 关系 quality_level 取值合法
+[PASS] 最终关系中不含待复核 pending_review
+[PASS] Neo4j 导出 CSV 与最终实体关系表一致
+[PASS] README 声明规模与 CSV 行数一致
+[PASS] report_stats_reference 规模句与 CSV 行数一致
+[PASS] README 声明单一最终图谱版本策略
+[PASS] 最终实体数 750–950、关系数 1800–2600（软区间）
+
+entities_final.csv 行数: 750
+relations_final.csv 行数: 1864
+neo4j_nodes.csv 行数: 750
+neo4j_relationships.csv 行数: 1864

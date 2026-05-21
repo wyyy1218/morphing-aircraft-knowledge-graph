@@ -1,0 +1,66 @@
+entity_types:
+  - id: E01
+    zh_name: 飞行器/方案
+    en_name: AircraftScheme
+    description: 具体飞行器、变构方案、总体方案。
+    example: 变构飞行器
+  - id: E02
+    zh_name: 变形方式
+    en_name: MorphingMode
+    description: 飞行器外形或结构的变化方式。
+    example: 可变后掠
+  - id: E03
+    zh_name: 气动布局
+    en_name: AerodynamicLayout
+    description: 气动外形、布局或构型。
+    example: 飞翼布局
+  - id: E04
+    zh_name: 结构部件
+    en_name: StructuralPart
+    description: 飞行器组成部分。
+    example: 机翼
+  - id: E05
+    zh_name: 变形机构
+    en_name: MorphingMechanism
+    description: 实现变构的机械结构或机构方案。
+    example: 折展机构
+  - id: E06
+    zh_name: 驱动/执行方式
+    en_name: ActuationMethod
+    description: 驱动变形或控制动作的方式。
+    example: 智能材料驱动
+  - id: E07
+    zh_name: 控制方法
+    en_name: ControlMethod
+    description: 控制算法、控制策略、控制系统。
+    example: 模型预测控制
+  - id: E08
+    zh_name: 飞行工况
+    en_name: FlightCondition
+    description: 速度、高度、攻角、飞行阶段等工况。
+    example: 高空高速
+  - id: E09
+    zh_name: 性能指标
+    en_name: PerformanceMetric
+    description: 评价飞行器或方法效果的指标。
+    example: 升阻比
+  - id: E10
+    zh_name: 任务场景
+    en_name: MissionScenario
+    description: 应用任务和使用场景。
+    example: 跨空域飞行
+  - id: E11
+    zh_name: 风险/约束
+    en_name: ConstraintRisk
+    description: 技术难点、代价、风险或限制。
+    example: 结构重量增加
+  - id: E12
+    zh_name: 验证方式
+    en_name: ValidationMethod
+    description: 仿真、实验、理论分析等验证手段。
+    example: 风洞试验
+  - id: E13
+    zh_name: 文档/证据
+    en_name: Evidence
+    description: 文档、页码、段落、句子等证据对象。
+    example: 证据句

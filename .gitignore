@@ -1,0 +1,56 @@
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Node and frontend cache
+node_modules/
+app/frontend_vue/node_modules/
+.npm/
+.vite/
+app/frontend_vue/.vite/
+
+# Build outputs
+app/frontend_vue/dist/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Temporary outputs
+*.log
+*_debug.csv
+*_backup.csv
+*_bak.csv
+*_copy.csv
+tmp/
+temp/
+
+# Large local-only model cache (if added later)
+models/cache/
+models/LTP-small/*.bin
+models/LTP-small/*.safetensors
+models/LTP-small/pytorch_model.bin
+models/LTP-small/model.safetensors
+
+# Local Neo4j / API secrets (never commit)
+.env.local
+.env
+app/backend_fastapi/.env.local
+
+# Raw PDF corpus (large; place locally per config/corpus_config.yaml)
+data/raw_pdf/*.pdf

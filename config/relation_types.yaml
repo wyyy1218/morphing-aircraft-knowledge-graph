@@ -1,0 +1,106 @@
+relation_types:
+  - id: R01
+    zh_name: 属于
+    en_name: belongs_to
+    description: 用于层级归属。
+    example: 变构飞行器 -> 属于 -> 飞行器方案
+  - id: R02
+    zh_name: 包含部件
+    en_name: has_part
+    description: 表达组成关系。
+    example: 变构飞行器 -> 包含部件 -> 机翼
+  - id: R03
+    zh_name: 采用变形方式
+    en_name: adopts_morphing_mode
+    description: 表达采用何种变形。
+    example: 飞行器方案 -> 采用变形方式 -> 可变后掠
+  - id: R04
+    zh_name: 具有构型
+    en_name: has_configuration
+    description: 表达飞行器具有某构型。
+    example: 飞行器方案 -> 具有构型 -> 飞翼布局
+  - id: R05
+    zh_name: 构型转换为
+    en_name: transforms_to
+    description: 表达布局构型之间的转换。
+    example: 折叠构型 -> 构型转换为 -> 展开构型
+  - id: R06
+    zh_name: 基于机构
+    en_name: based_on_mechanism
+    description: 变形方式由机构实现。
+    example: 变形方式 -> 基于机构 -> 铰链机构
+  - id: R07
+    zh_name: 由……驱动
+    en_name: driven_by
+    description: 表达驱动来源。
+    example: 变形机构 -> 由……驱动 -> 作动器
+  - id: R08
+    zh_name: 使用控制方法
+    en_name: uses_control_method
+    description: 表达采用算法或控制策略。
+    example: 飞行器方案 -> 使用控制方法 -> 自学习控制
+  - id: R09
+    zh_name: 适用于工况
+    en_name: suitable_for_condition
+    description: 表达方法或构型的适用条件。
+    example: 控制方法 -> 适用于工况 -> 大攻角
+  - id: R10
+    zh_name: 面向任务
+    en_name: targets_mission
+    description: 表达服务任务场景。
+    example: 飞行器方案 -> 面向任务 -> 跨速域飞行
+  - id: R11
+    zh_name: 提升性能
+    en_name: improves_metric
+    description: 表达正向性能影响。
+    example: 方案 -> 提升性能 -> 升阻比
+  - id: R12
+    zh_name: 降低性能
+    en_name: reduces_metric
+    description: 表达负向性能影响。
+    example: 方案 -> 降低性能 -> 稳定性
+  - id: R13
+    zh_name: 影响性能
+    en_name: affects_metric
+    description: 表达综合或不确定影响。
+    example: 结构部件 -> 影响性能 -> 控制品质
+  - id: R14
+    zh_name: 带来约束
+    en_name: introduces_constraint
+    description: 表达代价和限制。
+    example: 变形方式 -> 带来约束 -> 系统复杂度提升
+  - id: R15
+    zh_name: 解决问题
+    en_name: solves_problem
+    description: 表达方法或方案解决的技术问题。
+    example: 控制方法 -> 解决问题 -> 非线性扰动
+  - id: R16
+    zh_name: 引起扰动
+    en_name: causes_disturbance
+    description: 表达变构引发扰动。
+    example: 构型转换 -> 引起扰动 -> 气动扰动
+  - id: R17
+    zh_name: 通过方法验证
+    en_name: validated_by
+    description: 表达仿真、实验等验证方式。
+    example: 结论 -> 通过方法验证 -> CFD
+  - id: R18
+    zh_name: 对比对象
+    en_name: compared_with
+    description: 表达对比分析关系。
+    example: 构型A -> 对比对象 -> 构型B
+  - id: R19
+    zh_name: 上下位关系
+    en_name: is_a
+    description: 表达概念层级关系。
+    example: 折叠机翼 -> 上下位关系 -> 机翼
+  - id: R20
+    zh_name: 依赖条件
+    en_name: depends_on
+    description: 表达方法或性能的条件依赖。
+    example: 性能提升 -> 依赖条件 -> 飞行工况
+  - id: R21
+    zh_name: 研究发展趋势
+    en_name: has_trend
+    description: 表达技术和方法的发展趋势。
+    example: 变构控制技术 -> 研究发展趋势 -> 智能化

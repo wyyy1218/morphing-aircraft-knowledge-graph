@@ -1,0 +1,155 @@
+# 关系抽取触发模板（句内实体对 + 类型约束 + 触发词与距离）。
+# 字段说明：
+#   relation_type   关系英文名，必须与 relation_types.yaml 中 en_name 对齐。
+#   trigger_words   触发词列表，至少 3 个。命中任一即可作为候选。
+#   head_types      允许的 head 实体类型 en_name 列表。
+#   tail_types      允许的 tail 实体类型 en_name 列表。
+#   max_distance    head 与 tail 之间允许的最大字符距离（None 表示同句不限）。
+#   note            备注。
+patterns:
+  - relation_type: belongs_to
+    trigger_words: ["属于", "是一种", "是一类", "归属于", "归为"]
+    head_types: [AircraftScheme, ControlMethod, MorphingMode, MorphingMechanism, AerodynamicLayout, StructuralPart]
+    tail_types: [AircraftScheme, ControlMethod, MorphingMode, MorphingMechanism, AerodynamicLayout, StructuralPart]
+    max_distance: 25
+    note: 用于层级归属
+
+  - relation_type: has_part
+    trigger_words: ["包含", "组成", "由", "构成", "包括", "含有"]
+    head_types: [AircraftScheme, AerodynamicLayout]
+    tail_types: [StructuralPart, MorphingMechanism]
+    max_distance: 30
+    note: 飞行器/构型 -> 部件/机构
+
+  - relation_type: adopts_morphing_mode
+    trigger_words: ["采用", "使用", "具有", "具备", "实现", "执行"]
+    head_types: [AircraftScheme]
+    tail_types: [MorphingMode]
+    max_distance: 30
+    note: 飞行器 -> 变形方式
+
+  - relation_type: has_configuration
+    trigger_words: ["构型", "布局", "形态", "外形", "切换为", "变换为"]
+    head_types: [AircraftScheme]
+    tail_types: [AerodynamicLayout]
+    max_distance: 30
+    note: 飞行器 -> 气动布局
+
+  - relation_type: transforms_to
+    trigger_words: ["转换为", "切换为", "演化为", "变换为", "过渡到", "演变为"]
+    head_types: [AerodynamicLayout]
+    tail_types: [AerodynamicLayout]
+    max_distance: 25
+    note: 构型 -> 构型
+
+  - relation_type: based_on_mechanism
+    trigger_words: ["基于", "通过", "依靠", "借助", "依赖", "利用"]
+    head_types: [MorphingMode]
+    tail_types: [MorphingMechanism]
+    max_distance: 30
+    note: 变形方式 -> 变形机构
+
+  - relation_type: driven_by
+    trigger_words: ["驱动", "作动", "执行", "由", "通过驱动"]
+    head_types: [MorphingMechanism, AircraftScheme, MorphingMode]
+    tail_types: [ActuationMethod]
+    max_distance: 25
+    note: 机构/飞行器 -> 驱动方式
+
+  - relation_type: uses_control_method
+    trigger_words: ["采用", "提出", "设计", "使用", "引入", "应用"]
+    head_types: [AircraftScheme, MissionScenario]
+    tail_types: [ControlMethod]
+    max_distance: 30
+    note: 飞行器/任务 -> 控制方法
+
+  - relation_type: suitable_for_condition
+    trigger_words: ["适用于", "适应", "在", "条件下", "工况下", "用于"]
+    head_types: [ControlMethod, AerodynamicLayout, AircraftScheme, MorphingMode]
+    tail_types: [FlightCondition]
+    max_distance: 25
+    note: 方法/构型/方案 -> 工况
+
+  - relation_type: targets_mission
+    trigger_words: ["面向", "用于", "服务于", "满足", "应用于", "针对"]
+    head_types: [AircraftScheme, AerodynamicLayout, ControlMethod]
+    tail_types: [MissionScenario]
+    max_distance: 30
+    note: 飞行器/构型 -> 任务场景
+
+  - relation_type: improves_metric
+    trigger_words: ["提高", "提升", "改善", "增强", "优化", "增大", "增加"]
+    head_types: [ControlMethod, AircraftScheme, AerodynamicLayout, MorphingMode]
+    tail_types: [PerformanceMetric]
+    max_distance: 30
+    note: 方法/方案/构型 -> 性能（正向）
+
+  - relation_type: reduces_metric
+    trigger_words: ["降低", "减小", "削弱", "减少", "下降", "恶化"]
+    head_types: [ControlMethod, AircraftScheme, AerodynamicLayout, MorphingMode, MorphingMechanism]
+    tail_types: [PerformanceMetric]
+    max_distance: 30
+    note: 方法/方案/构型 -> 性能（负向）
+
+  - relation_type: affects_metric
+    trigger_words: ["影响", "改变", "决定", "作用于", "关联", "关系到"]
+    head_types: [AerodynamicLayout, MorphingMode, MorphingMechanism, StructuralPart, ControlMethod, ActuationMethod, AircraftScheme]
+    tail_types: [PerformanceMetric]
+    max_distance: 30
+    note: 实体 -> 性能（综合影响）
+
+  - relation_type: introduces_constraint
+    trigger_words: ["导致", "带来", "增加", "限制", "难题", "引入", "造成"]
+    head_types: [MorphingMode, MorphingMechanism, AircraftScheme, AerodynamicLayout]
+    tail_types: [ConstraintRisk]
+    max_distance: 30
+    note: 方案/方式 -> 约束/风险
+
+  - relation_type: solves_problem
+    trigger_words: ["解决", "克服", "缓解", "抑制", "处理", "应对"]
+    head_types: [ControlMethod, AircraftScheme, MorphingMechanism]
+    tail_types: [ConstraintRisk]
+    max_distance: 30
+    note: 方法/方案 -> 风险/问题
+
+  - relation_type: causes_disturbance
+    trigger_words: ["引起", "诱发", "触发", "产生", "导致"]
+    head_types: [MorphingMode, MorphingMechanism, AerodynamicLayout]
+    tail_types: [ConstraintRisk]
+    max_distance: 25
+    note: 变形/构型转换 -> 扰动/风险
+
+  - relation_type: validated_by
+    trigger_words: ["仿真", "试验", "计算", "验证", "分析", "实验", "对比"]
+    head_types: [AircraftScheme, ControlMethod, AerodynamicLayout, MorphingMechanism]
+    tail_types: [ValidationMethod]
+    max_distance: 30
+    note: 方案/方法 -> 验证方式
+
+  - relation_type: compared_with
+    trigger_words: ["对比", "相比", "相较于", "比较", "比之"]
+    head_types: [AircraftScheme, AerodynamicLayout, ControlMethod, MorphingMode]
+    tail_types: [AircraftScheme, AerodynamicLayout, ControlMethod, MorphingMode]
+    max_distance: 25
+    note: 方案/构型 -> 方案/构型
+
+  - relation_type: depends_on
+    trigger_words: ["依赖", "取决于", "受", "条件依赖", "受限于"]
+    head_types: [ControlMethod, PerformanceMetric, AerodynamicLayout]
+    tail_types: [FlightCondition, ConstraintRisk]
+    max_distance: 30
+    note: 方法/性能 -> 工况/约束
+
+  - relation_type: has_trend
+    trigger_words: ["发展", "趋势", "未来", "走向", "演进", "走势"]
+    head_types: [ControlMethod, MorphingMode, AircraftScheme, AerodynamicLayout]
+    tail_types: [ControlMethod, MorphingMode, AerodynamicLayout, MissionScenario]
+    max_distance: 30
+    note: 技术/方法 -> 趋势概念
+
+  - relation_type: is_a
+    trigger_words: ["是一种", "属于", "归类于", "称为", "可视为"]
+    head_types: [AerodynamicLayout, MorphingMode, ControlMethod, MorphingMechanism, StructuralPart, AircraftScheme]
+    tail_types: [AerodynamicLayout, MorphingMode, ControlMethod, MorphingMechanism, StructuralPart, AircraftScheme]
+    max_distance: 25
+    note: 概念层级

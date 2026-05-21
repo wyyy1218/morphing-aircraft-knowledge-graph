@@ -1,0 +1,67 @@
+entity_rules:
+  min_length: 2
+  max_length_default: 15
+  allow_long_if_in_dictionary: true
+
+  # 孤立实体（degree=0）中，若跨文档出现则倾向保留（避免过度清洗导致实体规模过小）
+  keep_isolated_if_source_docs_at_least: 2
+
+  # 典型页眉/格式污染（来自 PDF 抽取/期刊信息/编号）
+  remove_if_contains:
+    - "航空学报"
+    - "基金"
+    - "作者"
+    - "Vol"
+    - "No"
+    - "http"
+    - "www"
+
+  # 句子残片常见起始虚词/介词/连词
+  remove_if_startswith:
+    - "的"
+    - "和"
+    - "与"
+    - "及"
+    - "等"
+    - "为"
+    - "在"
+    - "由"
+    - "将"
+    - "该"
+    - "本"
+    - "本文"
+    - "其"
+    - "这"
+    - "这种"
+    - "上述"
+
+  # 明显动词短语/叙述性片段（多为抽取边界错误）
+  remove_if_contains_verbs:
+    - "进行了"
+    - "表明"
+    - "提出"
+    - "能够"
+    - "可以"
+    - "达到"
+    - "采用了"
+    - "使用了"
+    - "综述了"
+    - "介绍了"
+    - "分析了"
+
+  # OCR/编码残片常见噪声特征（保守：只用于“判定为 review/删除”的依据之一）
+  mark_review_if_contains:
+    - "�"
+
+relation_rules:
+  min_confidence_default: 0.75
+  allow_065_if_multi_evidence: true
+  min_evidence_count_for_065: 2
+  require_evidence_sentence: true
+  require_valid_endpoint: true
+  remove_weak_relation_words:
+    - "相关"
+    - "涉及"
+    - "提到"
+    - "研究"
+

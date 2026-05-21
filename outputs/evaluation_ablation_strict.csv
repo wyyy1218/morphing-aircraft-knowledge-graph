@@ -1,0 +1,9 @@
+﻿strategy,object,match,precision,recall,f1,pred_count,gold_count,tp,fp,fn,notes
+dict,entity,strict,0.331897,0.5,0.398964,232,154,77,155,77,实体：extract_method=dict
+dict,relation,strict,0.967568,0.502809,0.661738,370,712,358,12,354,关系：confidence>=0.85
+dict_rule,entity,strict,0.14747,0.88961,0.253001,929,154,137,792,17,"实体：extract_method in {dict,rule}"
+dict_rule,relation,strict,0.20078,0.939607,0.330861,3332,712,669,2663,43,关系：confidence>=0.75
+dict_rule_nlp,entity,strict,0.147144,0.987013,0.256108,1033,154,152,881,2,"实体：extract_method in {dict,rule,nlp}"
+dict_rule_nlp,relation,strict,0.170326,0.991573,0.290714,4145,712,706,3439,6,关系：confidence>=0.65（relations_raw 全量）
+final,entity,strict,0.2,0.974026,0.331858,750,154,150,600,4,实体：entities_final
+final,relation,strict,0.23015,0.602528,0.333075,1864,712,429,1435,283,关系：relations_final

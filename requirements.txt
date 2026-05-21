@@ -1,0 +1,14 @@
+pymupdf
+pandas
+numpy
+openpyxl
+jieba
+pyyaml
+scikit-learn
+tqdm
+matplotlib
+neo4j
+fastapi
+uvicorn
+python-multipart
+python-dotenv

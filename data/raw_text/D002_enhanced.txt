@@ -1,0 +1,2175 @@
+=== Page 1 ===
+m S - Hk Oct. 25 2022 Vol. 43 No. 10
+Acta Aeronautica et Astronautica Sinica ISSN 1000-6893 CN 11-1929/V
+
+http: //hkxb. buaa. edu. cn hkxb@buaa. edu. cn
+
+WBA: BEM. ERT. WEE, EF. BART REHMRKRRARG RAI MBAR. 2022, 43(10); 527449. RAN MP.
+WANG CC. LIUHH, et al. Research status and future development of morphing aircraft control technology [ J]. Acta Aeronautica
+et Astronautica Sinica, 2022, 43(10): 527449 (in Chinese). doi: 10. 7527/S1000-6893. 2022. 27449
+
+AE AS RAT aie Pa tl) 52 AR AC FB TK AG
+
+FE MRY  , Ema, RAB, ER, BER!
+
+1. HR MAEMAKY BUA S SRA LESH. Ae 100191
+2 PHRF R SAR. tke 100041 ed
+
+at
+sh BE ASR FRE A VSS MA LA 1 SIRI OR» DR LA
+JET Jy AAUINZ FAL (EL LSS UE REP Had EAC EE DRT BT SED EG BIE UDR
+HEA 9 SEER RRA AY RSME BIE. PYG Ai 2 HOT BE ED BE SP AR AF REO EE GB
+Ca ee pune ee eC ae Cees Coe eee ee ge
+AGRA 285 SPA RU AP AE AFI TT EM,
+
+wt
+RB i. AA ras PEMA BEBO BIN AE HE BE DEAS PE tl
+eS
+HESS: Vil; V249 aah NeaS: 1000-6893 (2022) 10-527449.18
+*
+
+UAC BEI MORI IE HY ALA
+FTN AL A 45 PR TOR IE LO IIE
+IAS TRE. SAE YE NYT aE IIE 45S EL
+AE AG BEE EAT ELA EDS ET .
+AF RE ALA SE HOB He AE BEE RE _p
+ee Sea Cee ee re
+AY TETE MD BR SMTA PS Js Th oh ep Se BIR COE iS
+SavareenmEmen cme NA 4 Fig. 1 Typical mission profile of a morphing aircraft
+4H ATRIAL). LL par a PAT RIA A 5 DL 8 eA AEH
+HULA AT. KAGE EG Bee age Em 64 AA eI AY 4 AE RSE 1 SEE RARER ZABIB
+la] — Kp ES FB I EME FE EK alta 8 EER 2 PILAR AZ? DF A BL EK . I) 2015 AF EW
+KATIA. AT 4 AF AY 58 25 AY EK BL 24 FY (Smart Intelligent
+FE FE BIB AR KAT HEHE Ke VERE SET ie S Aircraft Structures, SARIRSU) J#@ A; 2014—2015
+AS SEARS IO ALL RK AE. NASA 45 58 [RL 28 EEE SE SE (Air Force
+PERI AR YT BE. PLATTER HY RPE Research Laboratory, AFRL) # tt AHL A
+CFT RENO ORS EGE EL. SEE TE AE OR RARE (FlexSys) AVE. SEM FW IE LI I — AH RG
+Siisake 3 BEL SE RAN MY X<5 SF-111 SP-14,Be1 Ua sy FSR EL SE Hh BE Ae EE 1
+
+Ne Et
+
+Weis AHA: 2022-05-16; iR1& AHA: 2022-05-22; SAAHA: 2022-06-20; MAW AMAT IA): 2022-06-28 17:45
+
+Pa 2% HH ABU: https: //hkxb. buaa. edu. cn/CN/Y2022/V43/110/527449
+
+BEMA: HARARE AAA (61873295. 61833016); IL MARKS ERR AD SAFI CYWE-22-L-1205)
+* Af (ES. E-mail: ranmp@buaa. edu. cn
+
+527449-1
+
+© Wize ARE RB  http://hkxb.buaa.edu.c
+
+q
+
+
+=== Page 2 ===
+m = S Hk
+Se OL AYE AR BE IX — [a el NASA UTE A] RAE AR RCE A TTT EAS FB BEY 9 at EE PE
+
+¥F 2017 @ (EFF ET JE el A ik DY HL CSpanwise
+Adaptive Wing, SAW) 30 A FF HEH SF 2030 4E FF
+fig ER KALI TE ES. Te) — I. Bk te
+4H AG AB FG 4S f8& (Smart Morphing and Sensing,
+SMS) 39 Al. SE SLY BL Bet 7 FE Pe hl 5 ERS AN HY FE
+Be. TEP ER. AC ae LS tM AR ET KR
+“FRAG Ta RAF BB KE I SA BL PL
+Bay Fe UL AE SAT a RE ERT
+FEE FE IR ASS TE LAS AT Bae HES PROM
+STALE [a] GT i ELE la) EE RE
+| 2 2 Web of Science( WoS) EVA K # is] “ mor-
+phing aircraft” s%“ morphing wing” #8 & 74 Bll i
+20 4F BeBe YE ST ait AE OCR A thE
+F AER AT ait HY FFE RS BS EF
+
+Hil Pr VS MEA A PE PE hill ZR HE EE Tv sp PL
+AS SRR ED SERIE BPE ERE» BE ASF te BEE
+AE At BL AR Se AY AE Re MERE RE VAR FE HY BS Bj
+LER s ERIE AT PE till Tr TAT. HH Pk AR RIB
+AE Fy FA SF NL EB AN Wt Ged teas» BE AS 9 a SE
+ARG 45 HR BEE AC BL BS RT DR RR Sj RI
+rll) tL My SME reds ZA SS AS Pe hl D7 TAT. FE
+BEAR HS RY DBR RHE BE FE) AN iT Be a» YR FT BE
+
+AR AO EL TE UL Bet TOE SAUER. TRY LR BE
+18 EPS GF ARNE A EB 2 WR A
+ey » yf
+FEAT GR —
+
+AAS.
+
+»
+
+250 ‘e aN .
+200 s
+
+tie
+
+# 150
+
+is 100
+
+FL 2 WoS 1.48 PK C45 ah CARR BCE BE 1) 28 16
+Fig. 2
+
+Variation of number of papers of morphing
+
+aircraft published with years in WoS
+
+FLT EPS REDE UN OE HE
+Se Se AE NL A YR IEA (1) LIE Sb IE AS 5 zB
+iceelavanpeuannintintn %
+AEDS SLI AT HGS
+HEA AHL FAS FL RY OR AT BED ARG ET A WT
+A BR BITPA TATIE SEE) SE Fb BE AS A
+Le aes 2a, A Uae
+AFRO GR CAT RE. Be Th
+BLUFF EOS CAT BE NY RBI I AE ID 5 DI
+Ak ie «ALL PS OR HB YE 7
+APR T AIDE. FL SO BART 2 By Aa
+OCT HE EP a WBE bY FE K ce WRK.
+
+SRE BLE FA DE EASA BB STE: A 8 Se
+#8 ty AC Ee IAL ES
+PIE IL IEE PE A a I GA
+By BT BEN EAL,» BE RAE BE NY BH AS BEE
+
+B:
+
+\
+
+*
+
+nit
+
+(a) Fa RE BARISTA
+
+Radioulna bone Carpometacarpus bone
+
+Primary remiges
+
+al
+remiges
+
+(b) Fah FRA KAT aR
+
+3 fire BRR RAT ait
+
+Fig. 3. Bionic morphing aircrafts
+
+UPR. Abe AA OAR ST PE
+AS RAT ai iP EE HE Hil ASE SEE. SC HIKL 7 J
+PRAM SRR TER RT a8 a TP EY eR BI
+WIC SRP SCARE Be i Th FF TE AY Dd et
+He SCHRLIS iti 6 BRAS AT aie He UL BS HP By
+By A AY Ta IH «WY ANY UL SP aa a} BE AS A ait
+Ti TELA FE 2 SCHR 9 [BEY Ae THT AY SHE AE SK
+$7 at AY BP BCP EE Be Pe ll Fv TT OE Es FFT
+VE TEAR AS FT it AS TT th AY LG Sj HEAR. 3K
+PRL SRAM Se ST ITY AIG AR 1 i de AN TE 8
+Se AL 2S ie Hak CL a SH a AR Be HLM)
+
+527449-2
+
+© Wize ARE RB  http://hkxb.buaa.edu.c
+
+
+=== Page 3 ===
+An
+
+Hi
+
+Be JRE HO AE ET RNY JI SE
+JT RA. EGS SICIBR 8 ZS MAS SER BL
+POUL BEI ae 5 Sh OR ALE RP BE RHE
+ASS RAG BEBO LILA AEE oT RGR TEL
+We SS 645 BS AS TE: eG SES HL Pr HAT AEDES
+ABD BREE MERE Hil K BOVE TE NY BF AUS BBE
+YS Fate AR SICL EEE 10 AES ASK GREE I
+Sah AY SCHIREEIBDOE. CERT IR TH AE ad a
+CAE RE AS BEA aL Dy Ye GE FS ARE BE A
+RS LE HK SURE RA EAE RK PRES
+LE RAE LEB
+
+AR AS GAT it AB IE RE
+
+AS SAF BET WGA ok Ae a AS IE a
+fe ICME MEI WS AY IES A ROE. A
+PTR aE HSS
+EI CFE AE EAL RE — FOE, MG
+
+ZANE
+
+1
+
+ABE AT BR I Fs PAI BN TW
+‘ «
+BXHE er"
+Ll EERE ~\
+
+WY
+
+(UN ETE De SS NA & UR 7 38
+4h a) 4) TLR AR FAL AS PEE SS Ca BE CE BL
+(CRE we HL ie ake 2") IR RR GB
+
+od >
+4
+
+Noa BS HY BL AT a PY AU A A) LS A EY BP
+
+‘; A238)
+
+e
+
+Fig. 4 Combinations of inner and outer wing tilt angles
+
+for gull wing aircraft’”*!
+
+ESRF HE GR T AP Et SI EY
+Hs ST SE RF A 4+ ir BR WE J BA
+PAR HE «PH AA FE PIE BR AS
+JE. IBLBEAL MER RFF AR bP EE HEURAS
+CTE BL Ie AR ASH CIE iE, SC A
+25) aR TE OR I OT B44 RAS
+
+9 BRE ECA HE AS Td EE eB Se IRD «Te BRT SO
+
+LDN IDTE «SR Ja LEAT AE SS IS HA AS ad BAY HED» FE BCA S TU AY EI eS AE FY LL
+
+XT NY ae EME Mt PR RAT ITAL Ea DUTT «A i BE TE YD FE FT Be
+HS 30" -160" cE — ak A BIT 105 TE AR NA BUCH SFE BY Se HEP I BU a, fe ZEA AE
+
+ea
+vj ARG SE MEPL. CRT ASL Te RR OG
+
+PAG IB AAW SE 20° CAL PI
+4
+2S 35° RE K FFL WU OE 65°. LE
+
+WOR MUA RESEDA De HEI at OL SB
+BBAVIE AES BENG HUEPE AEE HOTZ. SCHR
+[22 )K¢— WE -MEE SS BED I fit ME FE AGW GB 3 4
+Dir BB 5 SU aek ALAS AS Bir BE HY HE RE a CS A BB
+BA AL ACFE METTLE TER GE Wp BE
+
+FEE BO TEAE ASR 7 as HE DT BE He OR BY SE
+H, (RMT i BE A RT a. EY
+DCB HE ASR AR EAT ES AP EY RA AR
+AE AN FG ARF a IT RTT RYT HE A ZB
+Zo EAS Be
+
+ab
+aE
+
+1.2 # Fe RK
+
+Xt FES AT aie OR BE. BES PM HY AB 2 TEBE RE
+
+ACIDE) 3 BU 45 TB BY the OL RI BA TE SE Dos
+RATED aE AY DAA De AS TF] E95 263 HH AS TA) BY te 0 EI
+TH. SCWKL23 Jism FW ET a COL 4) AY
+4 BH A ty & 77 BES: MOL OL oN BE BE ERR. a} Br
+TS Ao BES 6 Fy aie eS OT 2 BPA Al
+FAL Tb A IL RA a PA BE TS ie EA a . DASE BLA BE
+
+52744
+
+45 ARE SG oh cs EE AE FAVA FB AE PE
+AE (AL CR JRE IR Ft 28. ULE. BE ATTN TA =). PP —
+Pa EW) CF y a TAT. a AY AT DA a at Be Th
+RAT aS OAT BT BAY te HE DIE 2 PR TM. FE SE Bs
+RAT FESS HF TRE RAS ES RT RY AY JP
+CUE . IT HE pet EP RT TE FT ES BIE
+
+9-3
+
+© Wize ARE RB  http://hkxb.buaa.edu.c
+
+
+=== Page 4 ===
+fi
+
+Dx)
+3
+
+as
+
+Fi
+
+PCN At 5 AE AC BE DG NY 8 7D 5 BE EY) SH
+BLAS 2 A JTBE AY © SE Ba HES he OR FR AN aE SK
+40 ss BOI AG HE [) YE 1G AA E16 EH
+We A ft 22 AREY RAT AE
+
+ATS BESEAR ZE IE 30 FEE BR AZ
+FR AT 7 6 TS Ta eT TK UR AA Od OR BE
+Hee J AE AS GAT tit EH Em He HE CET 8 BE
+ACY RRR TT FR
+
+TRE AD EDL ie AJ A BE EY
+PA Uy FEF AF JS Dad 285 OT SH GE 4 18S FA A
+US ALA SR A) Ach SS 8 PSE BIT SRA
+Oe Od ee BE AS AAS it i” BY Dr SDE TA OS
+
+BS Ej PR BES ATE ATH IR AAS FY 8 OR A TB BE
+
+fe RAV IE 2D AL EAR SB ET
+JAF sb Me Se a He
+
+SCHR 32 TEL — 7 BA PR TAS I BERT
+bps tb SUITE EG AS SC SPT BE HE
+APE DDPG AYES CFT AE ALE SNE Ob Ae ar
+Wh AEA REL ARF 2d Ih LAG BH
+USAR SAC s KCL 33] Rt — A OB 8K A
+2B Ja TIA WY EPR fT at. Beth DDPG SEI XT RT BK
+ETE: AS WY RTE AR PF RTE DE AE I
+SCHR 3448 Mh T ABE DDPG SE At
+25 SFG AL Gnmanned Aerial Vehicle, UAV)
+FE SRI Be IEA ALA A
+(EARS PUG AE IIRL LS TE FT
+
+Werk FW VEEN EH EA Peo PSE REE.
+
+VE AT Be tit fea Be BS AE BA Ee RRs WAC TTT SE BL Aa FY LLG iy SEPARA ALR ELEY
+
+Fe TE OER ENED BAG RUG REE RE CAT HAY A ER
+PE Ap en W4E HE A. (EL IN FR ATT te CTE
+
+YE .Q-Learning.SARSA “#@# J“, A Fey
+
+LIRA Ve I I PR Te
+‘ «
+
+avec care
+{
+
+A A SER AT TUR ATE. YEH SURGE I ARIE
+APO BS BRR AR DH AER AY: SE [a] a. Yl] 2
+AT AEE LAAN AETL IB i 8 J 5 OR
+FIG TD. Fy SEEM SR PE ll Sy eR Dia] HE HE RR
+Ye. FY FA AY DR BE OA UE LTR BE Q
+#27) (Deep Q-Network, DQN) . REE Wi ze VE EK
+bb BE BYE?) (Deep Deterministic Policy Gradi-
+
+BRAG AER BE A OY ARE LE
+FRESE AL: AG BEET AC EPR 17 a HEE
+1 AOE Fe NC Be TE SN ET EEE
+URAL TAL BE KG. ARLE NY 2) Ze LAS BIO ASE
+IT EHEC BROAD eB
+JIU DLE RE Be Is BASH TST BR AE BEA TE I
+
+TE om
+‘e Oe °
+QO) "Rl SARGRE RM RO
+
+)
+
+ent, DDPG) , HF sig EK HR 4b EC Proximal\t | yfable 1 Morphing aircraft deformation strategy’??7+:313*
+
+Policy Optimization, PPO) 4. ‘
+
+HA ADL LR Ee Se «6 BHI A
+278 HIRE CIE BE AIL ED 9 I) RST BCA,
+45 HEME ES) ARS AE Te Os ALE SCHR LIF
+Xb — ANS RE AT RE PEA EP Q-Learning iy
+“645 BEML SEE Hil OE EL Bh ES MD
+BOL. TH EL Q pe RCAIE H BHF RGR A
+TAS KG A EL
+FES Q-Learning (< #H25 BCAY BYE 28 TA] Ti
+SS ATARI Ue tk Be A JE Sik BE RA
+Be HUCK HY FBT LL fp ea — FF LS I
+ie SY FS TES SE my BS ACA «E48 TEL SR Ss
+EDU. DDPG ie i URE BRAGA — Bh
+ASD ie oe hh EYE OR BEE 7 5G: DQN 4
+
+SCHRL30 ] HEH APSE Q-Learning iy &
+
+BE RE Ws A NG PT A I BENE Tr XK
+: AS SG fie Bal (22-24.35]
+FERRIER RS SK
+PY SMU it Fe PLS
+28 Ja RS!
+a 1b J (Q-Learning)
+cn i EL RE nl 25 jag [36-37]
+#8 FE EE RE HBG BR TE ah Be 8 IB 92-38)
+ah 16% J (DDPG) as FE + 48 a BAO
+2S ae
+
+2 ARPA RAT ti PE til
+
+2.1 2 &
+
+BRAS AT ait 5 FE SEY TRL HE SDT AT a PT AS
+Fea] 5 Fl 25 4) Sb FE A eR HE ah Be ER
+
+527449-4
+
+© Wie FR aE BB
+
+q
+
+http://hkxb.buaa.edu.c
+
+
+=== Page 5 ===
+An
+
+Hi
+
+= i
+
+PAAR AG PE INR Ne Se TL. Ate aE —
+AD HE TA ea A PE OO Ja Be PS hl te AY) Be TP AB
+He,
+AR Git SET IR BEI BY WRG BS SA att PY
+ZK ot Ai Eh AB Se 3 BS EE PRS IR
+BESET FE BE ain ah ie eh AT LR J aA
+ESA REAR TTR rR PRES TA RIT AB EP
+NY Bet AT ARAS 5 ob AB SUP IR BE BRIE MD ale 2B BL
+BEY SX AR . SE JER BE LS FY 7 LOR Ge ey RAT
+BOCA 5 Jeg SCAN IR BE RIE SL SK hc EN BE
+ASL A) Jeu 7B SE FZ HG HS BM AR RL Tat SH BY
+
+Sb oh EASA HY AEE «ay DA 220 a AE AS A a AY
+FEE GL — “PS BEE He WY & MAS AR BE RA
+22 WAS EEA TE EAT OE FE oT EP od A SU Je
+TUM AIRY AR ERIE, » SEF BLS BA AR BE 553 EL
+Je See HERE IE SP BC AT BE A Le A ah ai
+FRG BATA T PSIG AE EE UA AE 22 OR 8
+
+DegHE AT AENE Whe
+Q”
+2.1.1 BRIAR \\?
+AB IK KG Fabio HEHE NY RK
+JH he & a 83 ah ODOT TA 5. BE HA NR
+
+wed. eR A ay Ja °F whe Or a HI A
+YAR BS AY ett Ty 8% FE A iS BI PR Be)
+By WISE TTA «VA Be Fg 1 DE I SS BS Od TTT AZ
+FRE HORA 97 1A e-AE BR ORE  ILSS . Hie HA WB
+
+AE NE Se LARS HE EY) 2 BA PA EEE TT IK UN, WA oy
+
+ALY fy AG Oh I . CE EAS AT tt
+
+458 TZ OL. «iS ; »)
+1) FBP PIE ®,
+
+5 BI Us 1) — ARG Bh 4} AR IP Bh es Bh UE BG
+
+ON Ay SN aL A DT EE A TE 4 GR PE
+
+$l) Ze HS HBB TD es AE SR RY BE
+
+PU AS SE Ve Tr ER ART] 29 RG ARS HE TT
+
+Hl) BE KY) oh) Fy 2 I
+
+SCHR LO | A] FA AE ibe Fiz aE HY
+
+TE BLE QBLAY oh Hy Ae Be, AY DR FS Gd 8 J
+
+ncnmnwarscnst rsa
+
+i
+
+en fie” mR LAS HEH T
+Ne i Wi Fe E45 BE. AE 1h ET I EAR
+
+sat 7, TWO EY SR AILEY ay I YR hg BR MIE TB
+ALB HL NY KTP ERE. SCHR LA E ST Z aR
+7S As RAE RENO Mel ZO a Hy 2 I BB BED AS d a
+He fly HEIRESS 4a SHY BS «2 Pe
+Aa ee EY AS AL SEY OLS HE ek PE ASE HY
+EREILR. ScWwRLAS ) ELA oF BCH RET —
+ABFA BLAH EBL BH Dv) ZA ay Jy OEE
+Ay AYE Es 235 RY SF FEAR OUR A AE J BY RE
+FAD 05 LSE SMD TE FE AL a FIR 8 AS PH BE
+BLAU HE A OLA PERE. SCR 44] ll PAE ited Be
+ey tT Ale et Rag i BR BEB & Bl) 8 J 2B
+ADA Sf BOB SE ew te FAY KE.
+2 BN FE WY AR ed Be Ath a SE ALT Le —
+BESS Dr 30 5 ARS ee
+bY SJ HY A FR BE
+
+Bey I 0 AY ih as Be aK BY 2 «IP eT
+ST BPE HAE Be HE st hy WL UU ase EK) a FU 8 sl]
+fit PRUE SABIE FE YK — 45 PE AE ALE
+F 38 DPE
+sm esraka eS HAL RHR
+A ABE 9 8 FAP Pa) (AS ic at B88 5 A A PA
+a 29 gla 2 SP BOA D7 1K OR AE AY BE 28
+Beg oe a1: DATES
+Seen
+ary) ir BELA SC AB on BT SR He TE & PK ABE
+AY LAAN RAR A 2
+FA ae Mia]. a > Ty Tr BEY BC a. Pe END oy Tk AY
+fir FS BA eR aC AK fal 1 FY a
+SCHR 46 | Fil FD fics BH A ETE Se Fb Be HL AY AE
+Zee Ze VS hy Fy 2 BY. AL fad 1B ah TOR
+Sve Ti BE S Fb Se OL AY BAR KOR KAT.
+MRL 47 | LL NextGen Aeronautics fi 23 2 BJ AY
+“Pp oh Be” AE AK RL EE XT RR A EA
+Be fay Fl Be BZ AY SE Fe Mel A BA Ds
+TARA! 7 BE FRY TEE. SCHR LAB |
+FEF APRS CAT I LE FT IE XT Fb
+BEAR GAT ae A) 2 BE AS TAK AS HET A ih
+
+BE Jar Be FA. TA BA A GTR ZEA BY 2% BE I ARE
+16 TARR LA AR RAZ HEHE FT. SCM LAL ISLA
+AE HE BEY HN HD A Hy ELA RH AS hh SH «De Bot A
+FA te tt BY A Da Pe OR fe AS Bh fa 5 CE LA Ae bs RF
+
+OE 5 RFD SUA bo ti HS BA AE AE AG HE
+Z Will (AS ol) Hy EH TE OG ER eH Fh
+frm AA RI Tone ne. SCALA Heth 7
+
+— Fb zs oy JO EE HE hill SHE RF PAIR PE as 28 HS AE
+
+527449-5
+
+© Wie FR aE BB
+
+http://hkxb.buaa.edu.c
+
+
+=== Page 6 ===
+An
+
+Dx)
+3
+
+as
+
+Fi
+
+mit 45 AR OTR PE PE HOR FATA BD Fe DU DL AB
+ak SP A RE 45 BE NY a ER
+LSE 1) seh ay CE EWS IH PS EYRE
+fe fy FU PREY
+
+FAR BON EL: SA fa AD PE EB DL Al
+fy Tes Mr ie aa EE LO We TE I
+KSA ERIS TAGE RRS
+
+3) BLA
+
+OSL EL FEL SE TR PAS IH
+FR NYG wy FAV BN UL A VRC Ee WA ar aE
+Hy PE HELL BE HD EY NRT BUA 29 HR Ay «ILE
+TE AACS LR HIB TA ice
+BONS BIL EL DEAR
+
+SCHR LS OIA FTL AE TAT AS SH
+CAF RMS WIV ay EPR th IE LS
+fri AY IS dP ELBE BE POE
+ARIE BEE A) Jy EP Oy. ARS
+Ft JO HURL CTR | aS Be
+
+AY AER BH EL SE te EI BA BORE CE
+Fy BH
+
+Aa BRL Tee A FLAG BR NYT TY 2 OH
+RAE YE Vs 932 Bh WL AE. Le BAL TC CE ALS NO LF
+De HAD APE PRE HEL TW BAL Td CE FEB TE
+SEB TPE AMA. SCR 54) RAAT BRE
+Se A ie HS ah EN Te EET ESTE BL
+BE BO, SCARS 5] LAT HSE FEAL Hl
+FAL FEL BA AE SA BU SL 28 a HL
+Fy SEALE. FEAR BI TEE EA a RUE BS
+HAL, «SRE Fe UN 7 AE WG BOE Me SE LR
+Wan aMER VIE, SCHRLS6 SKE TAP EWLR
+FAL Tid ph READ HE Se Hy IL A Ls eB
+Galétkin 4 BL IGIE Ws WBE T RBRVS
+
+ENDIF BERLIN, SCHRLS 7 HAE Ah — ABA eH NTE
+
+a
+J
+
+“Sk LEAMA oe RL Fl Ag BE 7 AEE UVB
+HES TE C45 BE BN a EE IT WE AE WB
+UAT IZ WET aE KAP RR AY eA ME. SCHR SB
+BE IEEE 6 BE AD SID ID LE BB AE ALE HE
+
+HS ASCs IR
+DERE TRA A ABBY FA ME BNI FEE
+
+Wh SL We Tee Ha A Ae FA A HS 2 Ha PE
+SCHKLS2 OR FA FY 28a wk OEE B69 Pe til TA SE BIL
+FB IRS AA a OT HE lll. EE BR Js a i
+RAT st FY Hs A AE Be PE HS BG ET PE
+Tl BES YATE. SC RRLS 3 JBCTT A AE OT 6 Je dat
+BE AG FE en Be A FY IS LE EDR BE HY TEAS
+
+BBE IGT A. SSeS SIS a et BD ERE TNE
+
+us
+
+HAAR TE Ws He BL JE, MALT TVS Beg
+Wd AER T JE JULY ESS TMP BOR os
+OH] SL TT DI ML EPR C8 A
+BEI ZC AIT HL HE RE REF AL
+PE OLULAT AE 3z HY. LTT BH AS OTT EE BS
+
+FY Wh 5 Se CHE Sa A GD Wr ae FY HE BEAST
+
+2.1.2 Ze PEER
+
+Bill 2a it AY OBE LA. ER SR 9 a
+HR FE HY PAS «AS Te] Pe BA PASE SAT ae 6 A
+PAB AAR GPRS AE ES tes BEE Ae HE I Be
+RE AE » F251 MU AS SE BT YA BEM DT A hee OR
+iis Be TEE FT FS BCG Ah Se FE) eS A DS St
+All FZ AT PRL IS ABE AS Oo DTI. RE PB 2
+TR VB AR BE» TE TS BL Tr 1d cb BE ES Pn
+
+a
+
+"
+
+BA SOE A EASE Goh PSN FAVA BRE 7G Ds
+HCA BDL EL Pr EE (FS ST LA A 1
+Oh RB 19%
+
+EAS EE DUALS Bt BO 1 1 EAS
+JA ARRTSDI TR 0 (AB LATE 5 EIT A A BL >
+i PY Bi 9 wh Hw 2 HO ASME
+SWE TATTLE. ScHRLS9 TAB T
+
+es Cre er Oe Sie
+
+ihe
+:
+
+4
+
+ASAD WT OP tT Dr Et FA BE OTR 7 ie BP HE BS
+me] 5 Pel PSY GE A DG LS PR ET Ay Ee ae BE A SH PE
+FE XS So Re PE AY oe MLE. SCR OO JHE th Rh
+AE Be HE fr Hb SH AE EE TT HE OR A BR He
+TARGE AS Tr 1K XE RIE WL PA DE TT OP OT PK TT I HE AB IF]
+FI FS RR ASA atte 2 A) Bl) RE AA AS TE BS BY BE 1,
+FAT Be re FY ti WW SE A HE. SCR OL | Eh Ee
+(9 ir BZ EE PS Be. DAE AS OP Bt TT IE 4S BI 4S iB
+BY HY SY SCBA « DA tee AB tos BF SN ti a8 FL is NL
+42. BE AR he De TI EI TY
+AVE TY AAR. OCHIRL 62 | Aa BR oe AA A AS JIT
+TST IR TB AF AY SE EF DA EDT Ale hs SEE I. HAS
+BBE Ti AY 32s BY ER | OF EL Dae EI
+AGE KR Be AY BY Al FH Fb KE AG AD OR BI
+BIR ZA FA
+
+527449-6
+
+© Wie FR aE BB
+
+q
+
+http://hkxb.buaa.edu.c
+
+
+=== Page 7 ===
+An
+
+Dx)
+3
+
+as
+
+Fi
+
+TES AG TF IH AY HE a Es FLAY Sb et He
+LOVE BUT PENS EES RFT a ER TT IK 2 SCHR
+(63 iit ERE EY KAT ARE PR ETE 13 BK
+AVE CAT aR PE IT A. SCHR 64 OEE
+AMR ED BE OAT AY a Ee HE. AE A th ae BL OT Fb BE AY
+“EVE Eo EE BR TE LTR LR EN BY) 4% BD
+TBE ek AY EY 2 8 ig EI RA ZN AF BE IE 2 HE
+By SYA RAY © SCHR OS [HE HG AT at Hl AE 5 SHE
+VAS Sil 37} rs LEERY Sa A oh 4B oP BY zs AV PB 30 PE
+HET BU 5 EL. ME Wa Hi ti A EA te BY)
+FAP REE 5 SCHRLOG | 25 HH — BP A EAR ts He As BY)
+Dy Ai AB ANE KREIS EG, TS I
+POE AY AS EAE RT OOM, 5 UL ah 1 Tr HE
+
+TEMAS ib» AE THE Ze AS EE TT 1 Bl) BA)
+
+PE a Ae AE FAR PE AS Si BS BE IE ALT SS AR BEBE
+AB BI TG PAE AS a} it Se Had 1 Seb BD YS ZY)
+
+we eee PE. AY Be Ze tH BAR BEAN SE RE. ANE BEE
+Vi] fel
+2.2 ASHe Bl
+
+SAAS AT site EY) SP TE BE AE ee CO EO A A
+BS BUY Sb Ee, FF Ab AaB Ro LR ETE SB
+EAGLE Fy AT ES YG ae EY) Bik EE AE AS Al
+Me] 5 Ay 7S ASAT aaie AY PE Hl Be BS Th a OK TARY
+peik. ABW. Th BR FE PR ES RAT a RAT
+Pst AO RBA LION 4S RSA PERS Hil UD
+RZ! as Be(Linear Parameter Varying, LPV)
+Jee HR TEER HERS tll PB AE Bd. e207 a TS
+
+= , a 5 $A + ade te Hell eg
+WEBER PLSD TT BEE IZ EMRE IC eye ria EMRE HI ITI.
+8 a
+
+\ \ a
+Fy BOTS BLA
+bY
+Table 2. Mérphihg aircraft control methods'”*”!
+
+gy a ASE TER
+Noa Hag He BLE
+; Se 7 {Ff MY
+HERA RE CQ) Le + Bene” aniean
+hoe LoR™ Raa.
+LQR'?] Qo she
+LPV 32S Bip fa > AS HR
+LPV+ SP SOBE BA al + FBC aL aL + Sa 25 BH
+LBV + 2X Daa A} EO >? SEAR
+LPV-+ 38 25 Ja BE + HW . Tee
+LPV-+L2 $836 H+ 36S Pee nt to? AS AP
+Yee LPV 48 iil LPV-+ 4-48 i a AE S aad 1h 653
+tpv+ pipsy (RSS ” Te
+LPV+ PID!!! 7 Tew
+LPV + fk Ni BOR
+LP Vg Base FX HRCI AS AP
+$$ —
+LPR} a (84891 75 RR
+LPV®LER-H— + (4388 Wc PRE HAO AS AP
+BQ RR HEA, AP UB De RE BOOT Sy Ai ARIE Be
+JER ERE Hal EL) (ih 4H
+ADP + Fa WL BE AS AP
+BEE AP Pe UL BCI AS AP
+Be Pe UL BBO AS AP
+YS ML i 40921 ARIE
+Be AER SE Be HE Ae Be 2 891 ASE HR
+FR SEE Aa Ze Ba oR Be / MERE AD OO ASE
+sea HAE HHA i) 6 LI abe 9) AS AP
+a fe Fe ill op. » 5 . 9 S131
+FE WLI RE td HEN de + A 2 3 L880 AS AP
+FL UL BR J EE + it © HE BK + Q-Learning!*7! 45 a GRR
+FE WB RE ICARDA 2 BLP AE 3g [98 Deets Me
+if SE mB BE + BLP HR 2B 3g 199 Dae LE
+
+527449-7
+
+© Wie FR aE BB
+
+http://hkxb.buaa.edu.c
+
+
+=== Page 8 ===
+Fi
+
+as
+
+m 2
+2.2.1 fe BEZR MELE til
+fe Be Ay ae 8 Hl IK EE dh PID RE
+
+4H
+
+i|
+
+ill Haak DA] SS, AS PE PE hil SE. HC TT IE TE HR HY A BE
+VOPR Be TPES Be HE AS LH — EY) Ee PE
+Bi TTY AY ED. FE Ee aH i A BE
+Ht A — ae AY CR
+
+PID #8 il Fr WE AS CH POR 8 AY hd AS BL
+7a) fia) A, AA Be oR HY) A DE PE AGS PEE.
+fe till OT Be EA BF BL PID Fe hil BY Yee AE SE Bs BY he
+BE, Pel) PE CE I IY) RS RAT AE Hl BSE TT Pt
+
+Fy , 4a
+
+oes =A
+
+4H
+
+i|
+
+2.2.2 WR LPV Fe iil
+
+PERE OTT ae PE, » Co) ALS A Jes Sak AD BR
+BAT at FE FY CE BE ASAT tie) PG oh
+He Bey HS BV BAD HD BS LS HD,
+BRAG » SAT AAS AE ASG 19 it AR SE BEB HH BY AN
+Bi ne HE RE MOE HE. LPV A St Be AY FE
+AY AS RF Me Zl Ie HE — Hi] Zs SE OY FR BE EE AY
+eh « PS] Th EE BS ASG 4 ate HE AGE Sp HP oh] SL Ta BI)
+IZA. SAT. 4 SE ARR RT a KR BE RIB
+INE» OT BEEP 1 A LPV £6 hil ae PY HE 0 YS tii AL BUD
+
+RMT PID BIPM. Sone 4"™ eye PID HERR DBAs cee a. BB
+
+PeIHL LA BUA UA FE BEREAN ere ape Ae RIND LV Be DE mE C7
+
+BOL EL Jy OM ES ah ASHORE Hl LZ’ LPI 9 estar
+
+i AE WE AT ah SE LTE A EAE DL QD TENE
+
+SCHR 6941 PID HEA AME heh Aa BSE ARTES em Bika (7 0 LP
+
+FEAR ARE ACBL A AB ed RRO Ne AR ORMTEE I a ETT At AS AT SRE AH Zo HE
+
+See KERR K IG. .m NED re 2a fh BS, HE FE AE ORR RI RHE
+\ fH Hil PE A. Se RIP TER LBV BE
+
+ESROPIC-AH PID Heil RINE TE — x FB
+weer -abae ae 12 ge at
+TET BLE & Bh A 22 Mig MRS THA A A BE A
+HX» PID $6 dill sie > lS WBE FI Od Wr A eR OY Be HE
+ill «so AN FAY ah eS Se ER PS hill at PE A. Ae HE =
+YAY (Linear Quadratic Regular, LQR) # jill iz
+1H Pe til A) — SAY fe JE Vin] ek PST SH th, 8 ie HJ
+AES GAT si PE hil ABE BEEP HY. SCHR 70] 15 Fe
+LOR #2 iil WA RE BRE EE AT 8 Pr hee YY OE
+Oh FF FE BLE Jes aE HA AA) LQR AL ne
+Het LAG SSSA Pe hil AY EF. SCHR Ka BR
+TEI AL, Theodorsen Pa CA ARH SEY 2S
+TE Ta EMT FR EE TE OL Bk ET EE FE RF oP
+45 SK LOR DEFT BFF He til. HE WS Be EF Sh SN afi] HY AE
+FE AL BE He BM) Hil Pe el. SCHR 72 | ORGS TZ Bee
+PIE IE AAS Fh ETC AOL Fa ot BY BE DAU ake BE FA BE » TE
+BE AY SE Tih . ALA, LQR #8
+SEL LOS A PR ee AY Ge
+
+be SF PID Pedi) LOR Pe till S572 BEA VE PE hil FF
+YA LY ak Wa) SS 9 PS hd ST TE i BE PE AK
+{Tate tl ASIP RAE TIE Aaa LPV
+AGORA TE 2.2.2 WH ATIRSE FT LPV A
+25 ERY AES RAT aR HE th TIS
+
+4
+
+i|
+
+4
+
+ahill aie HY HE A HE 4 Se
+
+i|
+
+*
+{
+Xe
+
+So” WLR TT 2S SHAH
+
+iA RSE. SCHR 731% RRP 4 BER a
+Be BL Se STB Re STA nd 8 BH AE
+2 AIL ae RNY A Bl A HE TT SH A LI
+Tia) a ABE gS RIE AST, LP HE
+FE 5 SEA FI IR ES FF BBA ak
+stl UCSD HE 2S IE: Ey it ES AE EE
+CROWES LPV BG aN IH (ELA HE
+SP FS le SEL TR Hl. SCHR 75 JOSE
+A A A IO ek a a
+WL. Dadi fs IE Oy SEALE, LPV AS.
+iL a 4 DK Ue) AVR AA AP Bk BB
+FR AAT CEG BR Al. SCHR 76 aL LK] BE SS
+BI AD FT HAI FR it TO
+ci Sh HL IS RAPS id AR TG A SoH
+SABAB AY 2 SF Me HEAT EL HH IE. AT ARR
+OSE) BF Ti) 24 YL ME SA 9 AE Be
+HOP SEH.
+2) LPV+ #84 a8 HS
+PAE RTA RATTLE SABE K
+FFL BE th A Bh RE BE A
+ABORT BE MY BOE BLY BBC Zs EZ TMT BAe AE
+Hh ALE 2S CAT HE Hl K GES OME VI AEE TK
+FF RE BEA AR HE UBL 45 A PL BE
+
+527449-8
+
+© Wie FR aE BB
+
+q
+
+http://hkxb.buaa.edu.c
+
+
+=== Page 9 ===
+m
+
+= i
+
+alll aie ZS 2 Bi te SBE Sh oC A oh HY) ES 1 TIT EH, « 3
+AES tat VS AA. A TE FP. TE BES TE
+a BELGE AB AY DA is Fh eS BL OR Bc TT Pe hill tt. IF
+FAR BC HE AY HF Vi IE SC) ES HE EB es
+i LC BEHAVE RIE HE as °°" =. BEE ak A) Ss EA YY
+SYM], SCRIRL 77 ]-2E Pat HIE Bek ae HEY 18 St 7 Be TP A)
+Few Le ae AS ak A BE A. Pe ll aie PRE BE
+TEE OU YY 48 138 Beak WE HE ALIN BE oo AS HE BE HE Hh D7 IK
+HE WS PR UE BE ASF aie TEE POL BE LE a BP RE
+Bet AE 6 SCHRL78 | AQF EY SE Be EBD TA) 2S Al fk od AS
+SUBCAS . 25 tH AE BAR) ie AR Bt TE A aE L2G ak
+Epp 4 Jay — BCT UE Bek Ee WY S50 oD BE OG EL ir
+FAP AR AS Ao at FR a Pa hd BEE. SCHR 79 |ZE
+07 LPV ie a fy Bb ait F.C UE 2B (AS eh AY Fk
+
+FE Sy ig BE MT AE PAS TF a BY JE 2 PE zs oy EH GE
+BCE AN) He ZR HE th eb BE Te PAS BE hil AB EK
+40 ait fal FLASH ISD FED ob Be 7) EY HE BCS ae
+EK) $8 Hl CE (AL 4 ABI By SK HE ION. FS
+itil] PE FIG Ze AP BE CL AJ LP V Ble fie ee
+SG Ao a AY PE tl [a a. RE EN ET 7 AY
+M4 7B ASR AT it AY AE 2 HE ae HE Be ge EY, LP Vy 25 XE
+Vidk—2b iF. ALG oR A BE BY JE
+TE AR SEK EFT ER RAT aE HE hil KBE TT A
+BE REA. ABFA RK AT a EAE
+fe til Tr E eG Te BEL hil AT HE BH Pe Hi] 2 FE
+Lea al
+44] (Sliding Mode Control, SMC) +t
+ny ABR AY) tl 5 AS Le 2S PPR AY AK RS Ml
+
+BE HF 42: PES ik Dd EP hil Dv Bh Ae Je PE tl EPA Se He ERS Ha HAR HES LOCH PS hl] EH
+a TL 8 A RU A NEN AT AS Ri AS 4A MRA A AY
+ik AE (AB ik EY A Je BE ad . Hb AS WTAE 1G « GEL ABE FA Sie FE HR Ya aE “TT OAS” IK
+
+3) LPV+ He (tt ill Nt \- ASH UIs. HP RAS By WET Tt A eT
+
+LPV ULB T 2 23H 28 IANO IR te OT 2 BESSA FC K » RC EAS Hr BE HE hil BA Pe
+& PID abe her Mel J. DY BS AE He BR IS oe ABE SEP
+Arte till ASM ULI SK fRESOY BE SOME IATA. Bye PAE IETS PEARS Hi A 8
+AS Hay HH RR (Static Feédback, SOF) # il
+
+AT AEE RELI PINK
+
+Fi we ITT ALFA) SOP HEE 7 AAT PEHERN PID SCHR SAD EFA BR i 0 HY NEE tll (Finite
+PeLULT. IRSA SH HOHE MEM AME PID Heiiiath¢? Time CbiyyeFgence Sliding Mode Control.
+2a A, UE TT HE SE A — AA A PE PID RERIEEEE PSIG SE EF FAR EI A A SE Eh WL
+BB SCHROTT SCHR S1Th aH P_ONR LPV ASE. DIR HERB AR SL EATER
+PID Pei Be AVE PC AERE LPV BOO EA TRENT PHT WEB EE TE 1 98 OP AR HEI TSMC
+BARRE Ao Sc RG” A LS
+AY BAS HERE. SCARS KF RSME IS 5 BE TAL ay RE HE Hil IE NY FE PEAT L2H AS PE AE.
+FASE EAL ee LAT — ARES Be SCRE S61 ZE SC WR 84-85 ] 9% FH AE YEE Aa 9
+295 ME ELIE LEAL SUE Oy EE EP AB LV BEI RE BA — i aa mic
+SAAS EAR RE HER HEF EERE IE C47 ASR EASA RT EPH REP Ba BA
+BE fe TERE HH ER BES MO. ELBA Bee | PH GE ob BRD BU PE.
+AUSF DEAE 7. SCARS LKR REID RST IIE ARLR He oh BIL Oh EH
+HFS IR. ALKA BR ARE ARH ARDEP WR DE RE AE BE BE Ot 2
+EA ROR MAREE EAN EAL MEAL LPV PEWTER SERGE PEWECT T ODOT. BPR AE HE
+PH GASB A LMM LPV BO PHBE MR RR RAB BEY BOR LAP
+Nal AE WO A VE We RO BEE HA A iC EUR CARE Cea a Fe eI BO BA
+AE « HE. SCWR(SS THEME RAB BOSH HLM AA HY
+003 pee TSH BUS RL APLC
+BE SIL ME EE Td BL REDE
+
+WE LPV WE. HS EAE NE HLT BED RR RR WL ob BAPE NO Ped EG at
+
+527449-9
+
+© Wize ARE RB  http://hkxb.buaa.edu.c
+
+q
+
+
+=== Page 10 ===
+An
+
+Hi
+
+Fi
+
+as
+
+AR i ELE FT ER PE hill a5 A PRE
+2) Sept oH Fe iil
+FRAT A BE AY 3S AR. ES AT a dR hil A BE
+
+ne WK HE WS LE FF LEN HS AS EE A a PY Ti
+
+PRE KAT. PAG FE OA ate AY Se I PE hl I
+
+TRAE AS HE. BEE TK AR AS LU ae BC od LH
+
+fie TO BY Be RA BG FEAR BEE 8 tld A BE EY WD
+
+IML FD BIS a OF RG TK HE TIE S| AB) EB SG AT ait BE
+
+ill) SL. HE MN il PDE. PRE a) ik EKA
+SCHKLS89 | GEE TE BS RAT aE Be PE HR
+
+3. FFA iG ie hy AS HAL C Adaptive Dynamic Pro-
+
+gramming, ADP) itt S ie ft WR $8 hil A. Aa
+
+EERE ABA RAT ah AY to AS ff ae HE. BT AP
+
+BAIL sats HE AD A Bak LN Of) EET EB Pl
+
+HE BAS AMEE HY 8 AEA eo ERT RE
+
+eT ABR RAT ah AY AE Be PE A Bt BE
+
+EAB TARE A BS HE TT
+
+ACMA AE EI WARNE. SCHR OQTTTI ET
+ATR BA 2 HA BILAN NI e
+ee re
+BU AE SATE GH il RAR 2 WS TB Td es
+AY EET LANE SRY BIL T 2 4
+ide UL EL BE He HEHE WT Ta) RR SE RA
+PAZ BEM AUREL IT EAE. SRL OL] AE
+7 PRA RRA EP IA A TE MESA
+Bean Lib — Ah SHARE AE. BEL BE DY
+
+NHL BREST SE. AS DOR BEA EM Jz FE yf DLA
+SB RARER ME AN WHE PE AY 2 UK 45 BE BE Hl SE
+He Ail In) IE RE TBR. SCHR OZ Eb ae Ba
+AR i AA Be BLATANT RAR HE
+By HOLE BAL — EF FY By BLE RL
+Fi $6 AS FE iE NE ZS SP A BH) PEL EE Je
+EGE VE SILI EO) EBS HE BOOS Md EE TE BR
+RIE WAH ER HY SIE AB BR. CHRIST Eb
+LAG AR La a 2 AT Aa HE 2 BB KB
+By) — hE We HE Ee BBC
+Wa) ey AS TAGS Hill Fa WE EHH ZW HL BEAR OL
+FLAS BE > Hg EP UE HZ i) 2 BB TT EL LA Jak
+sg Dey De Da she HE Fs «EL AE 4 EO
+HAR) Siw 94 TEE et HE 5 BEY MA i By 2
+
+LS we fa) Qegpe O
+ON ee ae eee SAL cea eae
+
+ese
+
+“FE — th ZL 2A Had BE S$ ES Hl BE DS AL
+Kee AOE eS PALL ACES eee:
+ARASH HE FERRE LU EE OIE TF BERS HIR
+YOR ABE, MCWEL1OS TBETt T — Bh AEE EER HE
+Het AES 8 45 BE IE RPE HS EGE PES
+5 JT eae ed He PSO EL
+J AL T48 ANDITE BE A
+ET IL as a 25 AZ EA A A
+LI IHE Seal eI « ATT ANG ME A> FRE A
+PE ANON URE. SCHR L106 PID B 8c few
+
+RGN BIBI AY REF Wi Ew 5 SE BLT
+
+SPB AR He PC LAL Ae RH a gs NH a LT PD
+
+iy
+a8
+
+UL
+
+Sh PRR FA tit 2 sek WE IZ HET YE ARIE PA AE
+wie VE. OTA HH, OR fill J SHE EH lh
+HEPEAE ‘ ;
+
+ee?”
+2.2.4 ARE Pe th a
+
+bili 8 ATF BE BC AS FS SEG TH A JPR 5 HIE PE ll BE
+VO Uh BE ie FS hl aT I, AE AST aE
+ZR MELE hil ASCH ACL BE 77 1 TE LB) A
+He BET ARE AY 2B AS «CO HB Ze eA BE 7S
+He Be Ft EAS AT aa HE till A Be AY Pe Ht HEB. ZEAE
+RAT ae PE Hill BBE BLT Te TT aR A BS 8 Phill
+FE BEE PP HH ZS 2 SR EA J 2 2,
+
+A ZS DO] 2 Lee ll Ss LE HE ll AR A SB 2
+1 TP ME LA IE AY SZ 8 BY IE 2G ES Be HE
+Fy EE OTE 4 PE tll ik BODE CTT «BIE AT HE EL
+
+4
+
+HE DME HE tll © TT TA AEM DM IY Ta] RED EP BT
+whl Fe SE VA BE WHY A SET eG BPE I SY
+AT He tes 2 SCHRL9S |e BEI EK AT ae ZN A HE
+AE Be HE ae FS iE mE. ARF 4% 25 BN TF — PB re
+FY Sc Ae Pe ill D7 HS» HES |_A 28 Ld FB eR CH ZS PR] 295 OK
+ffi Eh Ae A BS) AN iE HE Ab ab Eo. Beit AEF A
+i DML JS A SH oh a HSE Ha tl ik» EE)
+HR Bas EE BE FL EEE:
+
+BR LA OJ AK ot RA EHR BI AR HE
+SE AY 36 EE A Se Od Bll ad 8 ThA — ae FY PE YE
+FAR BE. HEARS OTE AR BE Dc ist ETT PF a
+BS EAT oh PE EAT CWE. AR RAS IE RR GK
+AEM. TE BGC Jas TAT. SET ah FE J AY PE ll Be
+CAI Sia WAR. TEEN RAT a Phil BK SE
+TAT TAD» SR 2 OJ 8 hl Dr HS BY eh FE BE ye A FE te
+
+527449-10
+
+© Wie FR aE BB
+
+http://hkxb.buaa.edu.c
+
+
+=== Page 11 ===
+m
+
+= i
+
+He eb 78 Fe thi VE AE AP hd AE LIT BW
+SAG Pe ill a A GER AES Od PS hl A RE TT. CHK
+196 ARF = fA sh IY JE Ze PE I Se EE HIE,
+fit] Fy FRE IS Hy, SE A ll AB EP AS OL HV)
+FAG BET THE AS Pt ON BE TT HH
+FE ii SE wR HH Wd hE BE FL Se 4 8
+4 DFC HE ill as BF aR Ee J BS Te 2 vd
+BA HE— AE WEAR EPR RR E. SCHRLOT IMI
+TE ES SA AT ae Pe ll ik a Db a He il at AL PA as 8
+Pe WLM aT. AN PSE al AB HH QuLearning $f Y5 4E
+IM TKS FEAF EAR A HR BE IE EAA EY TF
+PETITES 2 TRUE BA I Pr Se He EY Pe Hil D7 IK FAB
+HAMA ASN A fas TRAP A A. ALP hil 48 HR
+MRE UK. SCMKL98 | RA Q pa Be ATE mS
+
+BLE BAG TOE RBC AL BE YE BE A OD
+APRS LER PE Aid A) He] BP, PP ER SO
+[al Ril th A ETRY
+
+“GATE HY ZS PD SWAT PEK 5 BR RE:
+BCR DE UEP. FES FF 45 BS AY TE
+FER ATW EWES. ER KG AE LES IZ
+Ay HE GLE DS HEE YAEL OP BEST A HAY BH BD
+Fe AS (SAG AS BY BS HEH id RE tla PE BER
+[108 Ft x} —26 8 CED 45 HL Ry CBR AAD A) A ok SE Hy
+7A ASKER HS All SY ad aE SAF BE ABE PE
+i524 RRA IM TE fe a 9
+ky fe WA TIA ASAT BRAS Hd 4) WT) LE A, hy — 2K
+ECOL IRAP Jy (IE LAG CE Be HE 2s
+Ne URE Hh 1G Ee EGS OR A. HF ELSE HE Pe AG BE
+
+eG BE AICI NY HITE F 5 BY BL
+
+é *
+Bs BE TT ETT AAV TP 2 5 IE AS A RP at > “PERE. ScWRC109] e SCHR 108 J AU AE wi L: «RF Ble
+
+S) Hy Ve whe SEINE Ui] ZEES PUT AP Oh SWORE
+ARO CE AEE Oi EE Hal FR BEL Hh ESAT RE
+Chaaaoeane (Nee
+
+CAE REET REM IEAR EE ALE IME RL
+Ab ACE 21 1 A se RD OM Ir eM) Be
+SIL A HE A MOM Te (LB Be
+SST ONL ate ee
+HEE SAS BEY OC LARD A
+
+2.3 HDR SA BE Bl
+
+N
+
+i A A AW OE MAE OR A I SU A BU
+AREIHL SPAS 2 BET MG AHL CP Je ACHE
+DLE AMC TY A IL Ha Fe
+vith 8 2 he SL RH SEL L104
+ELA SCI he, SARE tO mH
+EAR CAT BF GIGI NT LBL BS ACE EE
+1 FH BRAT 8 LN BF 1 LE LB IE
+fe — ARSE GTN al PY Mi ICA) 0 Le PGR
+iN PE PF IE. YR PE IE A RIE
+
+og BOMY TSF LAM BA Hy I A PH SE.
+
+EE G45 BB BH) SE BE HP BR LONE MRE BB eM HD BEET «EAE BE TY BE PA RHR
+
+\
+
+HE HE
+
+sun ea rm cies LON
+
+BL tL AR TY LE PR BRE AG EAE AFL
+ATA EI EA. Oe
+
+SPS il 2) He i] UL G45 BE PDA MH) —
+SR DAE, WBE PS AGE G45 BE AY BLN HE PRE A
+ARATE. CAT BE AE MEA ATH
+{al Ss 45 4 hs BS A Hd 4G Td HG AT
+PRB «Se (OH FE 45 BE AUR Ad AD RG TAL BL US
+“6458S HEA OT SE EI PS EC
+fel saz BL CT RES «ee WE A BE BE HD
+BAR BRAS RATE EAE. CHROOT Eb
+Ap A ME BN EA 7 A RH PT
+SL A AY OR LE SIRE UHL
+HERAT Teme We shh Be 3h 2 9 De Ke APS al ak Ew
+PPLE NY OR. OF GE GH A EN
+
+” Be REE
+
+BRAS AT ie PE hil OC AS ee PE Hill Pa] aL 9
+iB Mh Fike AB BY Be AAS SCHR A HT HE > (EL Bid aE
+RAT aT BCT ARIE RE SS Ph SR HE il De
+TFET A RG S| tH BOR ae 2 FR 7 PE HE Be Tt
+Vin} abl Sj LE aE pS BEV He « HE Hill 2 PAC AS ee hl El
+Vin) fel CHL RG Se MO AS ROT FE BY BL
+
+3 KR IEAA R
+
+3.1 fH ASR SB ae
+
+SSA AT BE Be AR AC RT TR SESE OD
+EO ORE GR AGE AJ 0 Od EY I HT TE 2B
+RAT ar FF HE FETE BR SA He hl Ge Er I
+BS 0 WINAMP Bi BE TAS RT ate 2 ET AY TID,
+
+527449-11
+
+© Wie FR aE BB
+
+http://hkxb.buaa.edu.c
+
+
+=== Page 12 ===
+fi
+
+Hi
+
+= i
+
+FEIF SLA HE AS A OC HE FT hil a PE BEY BT EL FEY BPE SAT a IY 2 OE AOR A
+Fe AR ORT FE AY A AES. FS PE Pe BEI GR RI ee hl SG ZS AS PE Hill — MATE PE
+HJ FES AT ae BE PE til ATES. EP EHP ;
+3.3 Shae
+WAL BRAS HE till BE ORY 4 SC HE till ae» FE We HE ah be Be EES HELE
+
+TEE FT PE rd 2 A bE HE tl ie He Fh PE ll HE SAE A Be Wo Wh] HE tll Be AR HE BE AE 5 BI ZY
+AE » Tel NOR A 0 Ad DE A A 2 ETT RTE RPS AT A EL oh HE es Be a
+UU ABCA AO AS HH EE AY DM IE TY AE TD ath Ag EEA HD 5 A RNY SE
+
+Wa) $25 ad BE A BS OF A BE POC HY HF HBB,
+Beat. FL 7 Hy — ARS 6 5 AE SE HE Si BAK
+ae REAL «TY AF Hy aS se 4S Hd 5 ADE
+BE WEIR CG BRS SE HAR Ud EE
+i RE A SBS Te BOK AP IE TE AY HE
+
+“TEE AN es FRET Wr _____----------,
+
+To) Ae bie VL, Mf peeeeooesomeesemeaass Ca
+Lommteet0 | gocemdinge, \ OS xr
+
+| ’ S STEELS USS
+
+TEALO VL, ——weeS} Be ct ca il
+interes, “poeeee et a i !
+5 SEP TEES AY A OEE ge VE | beoeoe Re
+t Ar, 4 Be 1
+Fig.5 A meta-learning-based _ in afrcraft intelli- Estate lag \ A ;
+gent control design Sh 1 BASALLY
+3.2 SHEN See al iH beececeeceecnengegaennns 2
+. . KOK Him KARRI
+wi as Fo BRIS PS 2 Ls Ley Fr te
+FI Hi EAS AT i BS AS He tl AB BED TT HY OE IE Fig: ! fifstration of morphing aircraft formation
+NP REA ALEK ABI AH SE ETE ae DEE eh A Pe Y”
+
+Via] 0, SCRE: . AS SK FE BE AY HE AE HG EAS ay? be ap
+
+HRB. DIP EY TR Ni
+
+BY ui 3) XS ASS Hal BE AQ VE TL. a EY BS AS ES 5 SWART tit EFL REARS PE hl RB EAR
+ny Ras HERAT SEU Wh ws ASH HAL AE ARR A) CAS GAP He IE
+Al 6 hy We SE AS HE WE bast FE ae BE sas We HH Be. Xe AB ASG A Bi PE hill FEAR vhuteinoebrn
+AE YE “orem maeatem see Re eos, ph FR AERA UC AR Tr THT ERG ft EI
+Gibh Wete-xe kM Re oNIn &
+2 BTVE NW ERR 5 CEP til A Be ETT TT. 2d
+FA wit Bi FA EY & Ba AS TOS ATT SE BE BETTIE
+AE SR AVG ME s LES AS Pe hill Dv TAD. AYE BE PE PS
+iil 77 HE WR LPV Fe Hl TIE AEB VE PE th IK
+FE PE Hi FTE 4 SEAR RAT AEE AS FH ER AR Pd HE
+> 47 T TPANZR IR s fia ve FBR RAT as Pe hil OP BC
+Beasveiil ZERATE PRE Kt ALE Hil 2 SSPE al Pl ea Ye EE. HELE A
+
+SS
+
+TREO ASE veil: NOY EIM-
+
+FL 6 HRA ABIEARE nbpk Bae EYE SOIREE TASK BE AT at PE til BEAR A IR
+Fig. 6 Illustration of deformation and subduction 1H IE MY AS KB AS AT a AY ZR ie BI] —
+process of a peregrine falcon TENA KS 4E SI VERA.
+527449-12
+
+© Wize ARE RB  http://hkxb.buaa.edu.c
+
+
+=== Page 13 ===
+Hit
+NE
+
+Fi
+
+(1]
+
+[2]
+
+[3]
+
+[4]
+
+[5]
+
+[6]
+
+[7]
+
+[8]
+
+[9]
+
+[10]
+
+E
+
+a
+
+= x th
+
+AJAJ RM. JANKEE G K. The transformer aircraft; A
+multimission unmanned aerial vehicle capable of symmetric
+and asymmetric span morphing|J ]. Aerospace Science and
+Technology, 2018, 76; 512-522.
+
+AFONSO F, VALE J, LAU F, SULEMAN A. Perform-
+ance based multidisciplinary design optimization of mor-
+phing aircraft [J ]. Aerospace Science and Technology,
+2017, 67: 1-12.
+MICHAUD F, DALIR H, JONCAS S. Structural design
+and optimization of an aircraft morphing wing; Composite
+skin[ J]. Journal of Aircraft, 2017, 55(1); 195-211.
+AJAJ R M, BEAVERSTOCK C S, FRISWELL M I.
+Morphing aircraft; The need for a new design philosophy
+[J]. Aerospace Science and Technology, 2016, 49; 154-
+166.
+
+FEI, BHM, Bw, By.
+a T-S BONES HILT]. fas. 2020, 41°82) ey
+LIANG S, YANG L, YANG Z X, et al. Kaleo yitter
+based T-S fuzzy control for morphing airbeaft[ [Y%. Acta
+
+WO: 724274
+
+Aeronautica et Astronautica Sinica,
+Cin Chinese). ..
+HE DEAE. GR
+CJ]. fi 25 fi 8 Be AR walk bo
+YIN WL, SHIQH.
+
+BL 5 SP OK SRG
+: 24-29,
+
+view of material and structure for
+morphing aircraft skin (J, Aeronautical Manufacturing
+Technology, 2017, 60(17); 24-29 (in Chinese).
+
+BE AEM, DRE, ARE,
+BOY Hii NE KT SAREE ALT fis 44k. 2018,
+39(2): 121518.
+
+GONG CL, CHI F H, GUL X, et al.
+
+-F Karhunen-Loéve JR
+
+Optimal a
+method for distributed morphing aircraft based ar-
+hunen-Loéve expansion[ J]. Acta at) stro-
+nautica Sinica, 2018, 39(2): 121518 Cling
+CHEN Y C, SHEN X, LIJ F, et aN oy: hysteresis
+identification and compensation based on the discrete Prei-
+sach model of an aircraft morphing wing device manipula-
+ted by an SMA actuator J]. Chinese Journal of Aeronau-
+tics, 2019, 32(4): 1040-1050.
+
+RF. WH, EG. SH. BT ae AYE WE 59 A PR
+fal 9 PE Pe tl ae BIE LI]. Ped RR. 2017, 32011):
+933-1940.
+
+CHENG H Y, DONG C Y, WANG Q, et al.
+
+Non-fragile
+inite-time robust controller design for morphing aircraft
+[J]. Control and Decision, 2017, 32(11); 1933-1940 (in
+Chinese).
+
+BAO C Y, WANG P, TANG G J.
+
+Integrated method of
+
+guidance, control and morphing for hypersonic morphing
+
+[11]
+
+[12]
+
+[13]
+
+[14]
+
+vehicle in glide phasel J]. Chinese Journal of Aeronautics,
+2021, 34(5): 535-553,
+
+TKSE » Sew. DATE. Ae. FY HE AE SRT ae FOE Se
+EH oy TL). KAM, 202106): 14-23.
+ZHANG Y, ZHANG W, BIED W, et al.
+
+WSR
+
+Research sum-
+mary and development trend analysis of intelligent variable
+aircraft( J]. Aerodynamic Missile Journal. 2021(6): 14-23
+Cin Chinese).
+
+KARASEK M, MUIJRES F T, DE WAGTER C, et al.
+A tailless aerial robotic flapper reveals that flies use torque
+coupling in rapid banked turnsLJ J. Science, 2018, 361
+(6407); 1089-1094,
+
+RAMEZA NA, CHUNG SJ, HUTCHINSON S. A bio-
+mimetic fob We platform to study flight specializations of
+
+snl, Science Robotics, 2017, 2(3): eaal2505.
+¢
+
+4a
+ppbANTEL T G. A linear input-varying framework for mod-
+
+. . ling and control of morphing aircraft{/D]. Gainesville;
+
+4EF Kalman 28 Be a 2 AC iN 4
+
+Or
+
+Ye %5)
+[16]
+[17]
+
+University of Florida, 2011.
+
+AJANIC E, FEROSKHAN M, MINTCHEV S, et al.
+Bioinspired wing and tail morphing extends drone flight ca-
+pabilities_J ]. Science Robotics, 2020, 5(47); eabce2897.
+CHANG E, MATLOFF L Y, STOWERS A K, et al.
+Soft biohybrid morphing wings with feathers underactuat-
+ed by wrist and finger a ia Science Robotics, 2020,
+5(38); eaayl1246. \ +
+
+BARBARINO §NBI Sah, O, AJAJ RM, et al. A review
+of morphing Rist LJ]. Journal of Intelligent Material
+
+System pee Structures 2011, 2209); 823-877,
+
+(18) 4 KDC4ZHA0 SW, DA RONCH A, et al. A review of
+
+Asn
+aX
+Nt 1
+
+\e
+
+[20]
+
+[21]
+
+[22]
+
+[23]
+
+527449-13
+
+QD) ie and analysis of morphing wings[J ]. Progress in
+
+Aerospace Sciences, 2018, 100; 46-62.
+
+CHULL, LI Q, GU F, et al. Design, modeling, and
+control of morphing aircraft; A reviewLJ]. Chinese Jour-
+nal of Aeronautics, 2022, 35(5): 220-246.
+
+SEIGLER T M. Dynamics and control of morphing air-
+craftLD]. Blacksburg: Virginia Polytechnic Institute and
+State University, 2005; 51-72,
+Le: 2S (AK AT ah St AE AE Dee Ye ALI. Be
+{UT MARA. 2020, 48(6); 5-11
+WANG Q, LIU H H.
+
+XIE,
+
+Intelligent autonomous decision-
+making and control of morphing aircraftLJ ]. Modern De-
+fence Technology, 2020, 48(6): 5-11 (in Chinese).
+
+SHI R Q, WAN WY. Analysis of flight dynamics for
+large-scale morphing aircraftLJ]. Aircraft Engineering and
+Aerospace Technology, 2015, 87(1): 38-44.
+ABDULRAHIM M, LIND R. Control and simulation of a
+multi-role morphing micro air vehicle; AIAA-2005-6481
+[LR]. Reston; AIAA, 2005.
+CHEN X Y, LIC N, GONG C
+
+CL, et al. A study of mor-
+
+phing aircraft on morphing rules along trajectory] ]. Chi-
+
+© Was EF Fi
+
+http://hkxb.buaa.edu.c
+
+
+=== Page 14 ===
+An
+
+Hit
+NE
+
+Fi
+
+[26 ]
+
+[27]
+
+[28]
+
+[29]
+
+[30]
+
+[31]
+
+[32]
+
+[33]
+
+[34]
+
+nese Journal of Aeronautics, 2021, 34(7); 232-243.
+LECUN Y. BENGIO Y, HINTON G. Deep learning[J1.
+Nature, 2015, 52107553): 436-444,
+
+LITTMAN ML. Reinforcement learning improves behav-
+iour from evaluative feedback [J]. Nature, 2015, 521
+(7553): 445-451.
+
+MNIH V, KAVUKCUOGLU K, SILVER D, et al. Hu-
+man-level control through deep reinforcement learning[ J ].
+Nature, 2015, 518(7540); 529-533.
+
+LILLICRAP T P, HUNT J J, PRITZEL A, et al. Con-
+tinuous control with deep reinforcement learning [ EB/
+OL]. (2019-07-05) [2022-04-18 ]. https: //arxiv.
+abs/1509. 02971.
+SCHULMAN J.
+
+org/
+
+et al.
+Proximal policy optimization algorithms EB/OL]. (2017-
+08-28) [ 2022-04-18 ]. org/abs/1707.
+06347.
+
+WOLSKI F, DHARIWAL P,
+
+https: //arxiv.
+
+VALASEK J, TANDALE M D, RONG J. A reinforce-, NS
+
+ment learning-adaptive control architecture for morphj aN
+[J]. Journal of Aerospace Computing, Tniorntttip : )
+Communication, 2005, 2(4); 174-195. “4 .
+paisa. 48. HT. AE. REP ey Me ian
+ial i 2B as SS FTE Hh PE LN. eG Ta KE
+KR. 2019, 37(4):; 656-663. s X
+
+YAN BB, LI Y, DAI Ridge Radabptive wing morphing
+
+strategy and flight @ sch path of a morphing aircraft
+
+based on reinforcementylearning [EJ J. Journal of North-
+western Polytechnical University, 2019, 37(4): 656-663
+Cin Chinese).
+Ya WE » XI TEA
+A ESE HEE PAY Di
+1153-1159.
+
+PLOT. SE. VRE GR 1 AF A) TERR RTT
+
+learning and its application on autonomous shape opti
+
+LJ J. Journal of e regs tics,
+2017, 38¢11): 1153-1159 Gin Chingse) ie Ny a
+
+3. WAR. MPMI. 2. ate DDPO HY BK eR
+A ATE DELTA HER AEE A. 2022, 48
+(5): 910-919.
+
+SANG C, GUO J, TANG S J, et al.
+
+tion for morphing aircrafts
+
+Autonomous de-
+formation decision making of morphing aircraft based on
+DDPG algorithm [J]. Journal of Beijing University of
+Aeronautics and Astronautics, 2022, 48(5): 910-919 Cin
+Chinese).
+
+LIR Z, WANG Q, LIU Y A, et al. Morphing strategy
+design for UAV based on prioritized sweeping reinforce-
+ment learning C]//IECON 2020 The 46th Annual Confer-
+ence of the IEEE Industrial Electronics Society. Piscat-
+away: IEEE Press, 2020: 2786-2791.
+
+XIA W B, WANG W H, ZHANG W. The optimal sweep
+
+a
+
+[36]
+
+[37]
+
+[38]
+
+4
+
+[40]
+
+[41]
+
+*
+
+angle design of a morphing firebee drone in a cruise mis-
+
+sion C]//2021 33rd Chinese Control and Decision Confer-
+
+ence (CCDC). Piscataway; IEEE Press, 2021; 5472-
+5477,
+LAMPTON A, NIKSCH A, VALASEK J. Reinforce-
+
+ment learning of morphing airfoils with aerodynamic and
+LJJ. Journal of Aerospace Computing,
+Communication, 2009, 6(1): 30-50.
+
+IKSCH A, VALASEK J.
+
+structural effects
+Information, and
+
+LAMPTON A,
+
+Reinforce-
+ment learning of a morphing airfoil-policy and discrete
+learning analysis; AIAA-2008-7281LR]. Reston: AIAA,
+2008.
+
+VALASEK DOEBBLER J, TANDALE M D, et al.
+Improved aqaipfive-reinforcement learning control for mor-
+
+ingNuptanned air vehicles[. J]. IEEE Transactions on
+
+4
+mpdyems. Man, and Cybernetics, Part B (Cybernetics) ,
+
+4008, 38(4); 1014-1020,
+
+IK EAL. a8 EA. 2019, 3703): 426-
+443,
+
+BAI P, CHEN Q, XUGW, et al. Development status of
+
+key technologies and expectation about smart morphing
+aircraftL J ]. Acta Aerodynamica Sinica, 2019, 37(3):
+426-443 (in Chinese). ge \%y
+
+NIKSCH A, YORARER 9. STRGANAC T, et al. Six
+degree-of-freed némical model of a morphing aircraft:
+ATAA-2009-5819 Cf J. Reston: AIAA, 2009.
+oBRALENIC B, SUBBARAO K. Modeling of dynamic
+
+| Yds? morphing-wing aircraft J]. Journal of Aircraft.
+
+\ a
+Qo? 48(2), 424-435.
+
+Ath
+. + aN Xe
+WENN. LIU ZH, ZHU LP, et al. Deep aA: e?
+t
+miga-
+
+[43]
+
+[44]
+
+527449-14
+
+Ax.
+[J]. FALE, 2017, 98C11); gg MAY RHE. ECB. LARS. Z RAE APL I BL Hb 3 74
+
+PRPELI I. fias #4. 2010, 3104): 679-686.
+
+YUE T, WANG L X, AI J Q. Longitudinal multibody
+dynamic characteristics of Z-wing morphing aircraft [J].
+Acta Aeronautica et Astronautica Sinica, 2010, 31(4):
+679-686 (in Chinese).
+
+(UL, OR. AS Be ERIC ALA BL on 9 fi Go
+BrLC]//38 =F = InP PE il DGS CECE 4H). ALR:
+PEE A oy b7# 2. 2014; 109-114.
+
+HE Z, LU Y P, ZHENG M
+
+M. Simulation and analysis
+of perching manevers for morphing UAVS[C ]//Proceed-
+ings of 33rd Chinese Control Conference. Beijing; Chinese
+Association of Automation, 2014; 109-114 (in Chinese).
+SEE. Mw. Fil ER) PR (4 SET 8 od
+GRRE HII. AS TMAH FHA, 2016, 38
+(8): 1951-1957.
+
+GUO J G, CHEN H J, ZHOU J, et al. Dynamics model-
+
+Te A
+
+Fay .4
+
+ing and characteristic analysis for vehicle with asymmetric
+span morphing wing J]. Systems Engineering and Elec-
+
+tronics, 2016, 38(8): 1951-1957 Cin Chinese).
+
+© Was EF Fi
+
+http://hkxb.buaa.edu.c
+
+
+=== Page 15 ===
+An
+
+Hit
+NE
+
+Fi
+
+[45]
+
+[46]
+
+[47]
+
+[48]
+
+[49]
+
+[51]
+
+[52]
+
+[53]
+
+[54]
+
+[56]
+
+DAI P, YAN BB, LIUR F, et al. Modeling and nonlin-
+ear model predictive control of a variable-sweep-wing mor-
+phing waverider [J J]. IEEE Access, 2021, 9; 63510-
+63520,
+
+GRAUER J A, HUBBARD J E. Multibody model of an
+ornithopterL J]. Journal of Guidance, Control, and Dy-
+namics, 2009, 32(5):; 1675-1679.
+
+SHI R Q, SONG J M. Modeling and control for an in-
+plane morphing wing C]//Proceedings of the 10th World
+Congress on Intelligent Control and Automation. Piscat-
+away: IEEE Press, 2012; 1430-1435.
+
+YE FUL. FhSR ARIE RAT ae ON KT LL].
+Kw: ERAS, 2015.
+JIANG G J. Dynamic modeling and flight simulation of
+
+flapping wing aerocraft|,D J]. Changsha; National Univer-
+sity of Defense Technology, 2015 (in Chinese).
+
+WANG XM, ZHOU WY, MURN, et al. Modeling and
+
+(JJ.
+106254, ‘ .
+wR. A IL 1 A NC a
+[D]. HB: PAAR KE, 2013q0. 6 9”
+
+in;
+
+Tt
+
+Aerospace Science and Technology,
+
+TONG L. Multi-body dynamic itode ghd flight con-
+trol for asymmetric variable swgep\airéyafts| D]. Hefei:
+
+University of Science and s tipi: of China, 2013 Cin
+Chinese). \ \ se
+
+TKAS. RARE. AB SAG FE BE Jn EE as He
+LI]. ACS ALA i RK A AIK. 2015, 4101): 58-64,
+ZHANG J, WU S T. Dynamic modeling for a morphing
+
+@@¢
+
++F
+
+aircraft and dynamic characteristics analysis[ J]. Journal of
+
+41(1): 58-64 Cin Chinese).
+
+eling and control of a novel catapult launched tandgm-
+
+NY
+‘ x
+GAOL, JINH Z, ZHAO J, et al. Flight rane of
+. §F
+ng
+
+micro aerial vehicle with variable sweep[J ]. C *: A CeSSs
+2018, 6: 42294-42308. . SS
+
+MA H, SONG B F. PEI Y. et al BWicitncy change of
+control surface of a biomimetic wing morphing UAV[J].
+
+IEEE Access, 2020, 8: 45627-45640.
+
+SVOBODA F, HROMCIK M, HENGSTER-MOVRIC
+K. Distributed state feedback control for aeroelastic mor-
+phing wing flutter supression[ C]//2018 26th Mediterra-
+nean Conference on Control and Automation (MED). Pis-
+cataway; IEEE Press, 2018; 575-580.
+
+MORAVE] BARZANI S H, SHAHVERDI H,
+AMOOZGAR M. Parametric study on the dynamic aero-
+elastic analysis of a two-stage axially deploying telescopic
+wing LJ J. 2022;
+107754632210741.
+
+MENON A N, CHAKRAVARTHY A, GRUENWALD
+
+Journal of Vibration and Control,
+
+BC, et al. Modeling and control of uncertain hybrid struc-
+erform-
+
+AIAA,
+
+ture flexible, morphing wings with stability and
+ance guarantees; AIAA-2020-1078LR]. Reston:
+2020.
+
+SBA. PRA. RAR. TE O47 ah RT FE OF 5
+LI). Aas eR, 2013, 3104): 413-419, 436,
+GUO D, XU M, CHEN SL. Research on flight dynamic
+
+modeling of highly flexible aircrafts_J ]. Acta Aerodynam-
+ica Sinica, 2013, 31(4); 413-419, 436 (in Chinese).
+
+VEAP. RHE RAT tt 2 RAT OT ERA ER
+AMD). PIR: ALA MAAK. 2016,
+SHEN H X. Structural, flight dynamic modeling andun-
+
+modeled analysis of very flexible aircraft{ DJ]. Nanjing:
+
+Nanjing Unjrersiry of Aeronautics and Astronautics, 2016
+
+inGhinese).
+cog he Cetera Crt a) ‘EIA OR IE LD). we
+Os HOTA MT RICK 2012.
+
+simulation of mass-actuated flexible aircraft for roll control PS ‘(?
+-
+
+2020, OY
+
+[60]
+
+[61]
+
+PAN
+
+GU X. Flight dynamic studies of a flexible folding wing
+aircraftLD]. Nanjing: Nanjing University of Aeronautics
+and Astronautics, 2012 (in Chinese).
+
+HUANG R, YU X H, ZHOU X H. Efficient nonlinear
+aeroservoelastic modeling for morphing wing with bilinear
+stiffness[ J]. AIAA Journal, 2021, 60(5); 3135-3146,
+
+i ab. TEA RE TaD a aL HE BEE D I,
+Bes DAL TW ag 2014.
+
+HU W. Resed
+characteristicop foiant aircraftL DJ]. Xi’an; Northwest-
+ern Pe £Qpnteal University, 2017 (in Chinese).
+
+WEN SMT BL REAL HES Ob EB RH
+
+w dynamic modeling and aeroelastic
+
+Qt ALKA AE, 1997, 6(3): 13-18.
+Beijing University of Aeronautics and Astronautics, 2015, 4 Y ‘YANG L, QU G J. Dynamic model of flexible multibody
+
+Le
+
+>
+[63]
+
+[64]
+
+[65]
+
+[66]
+
+[67]
+
+527449-15
+
+system with topological tree configuration| J]. Spacecraft
+Engineering, 1997, 6(3): 13-18 (in Chinese).
+GADIENT R, LAVRETSKY E, WISE K. Very flexible
+aircraft control challenge problem: AIAA-2012-4973LR ].
+Reston: AIAA, 2012.
+
+KIM J K, HAN J H. A multibody approach for 6-DOF
+flight dynamics and stability analysis of the hawkmoth
+Manduca sexta J]. Bioinspiration & Biomimetics, 2014,
+9(1): 016011.
+
+Fig. FIER. RUE CT ae oh ES OK I OF
+PE]. APT AAA EH, 2017, 3712): 1224-1228.
+YU Y, WANG Z J. Modelling and simulation method for
+
+flexible wing aircraft_J]. Transactions of Beijing Institute
+of Technology, 2017, 37(12): 1224-1228 (in Chinese).
+MEIROVITCH L, STEMPLE T. Hybrid equations of
+motion for flexible multibody systems using quasicoordi-
+natesLJ |. Journal of Guidance, Control, and Dynamics,
+1995, 18(4): 678-688.
+
+SHI R Q, SONG J M. Modeling and control for an in-
+
+© Was EF Fi
+
+http://hkxb.buaa.edu.c
+
+
+=== Page 16 ===
+mR = - ik
+plane morphing winglC]//Proceedings of the 10th World tics, 2013, 26(4): 909-917.
+Congress on Intelligent Control and Automation. Piscat- [78] DONG C Y, LI W, WANG Q. H.. control of switched
+away: IEEE Press, 2012; 1430-1435. systems with nonideal switchings and its application to
+
+[68] SHIR Q, SONG J M. Dynamics and control for an in- morphing aircraft J]. Procedia Engineering, 2013, 67:
+plane morphing wingLJ]. Aircraft Engineering and Aero- 100-109.
+space Technology, 2013, 85(1); 24-31. L79} BEB). BSR. fe. ZEOR Rta ae LPV Ati 5 1 Ee a
+
+[69] OKTAY T, COBAN S. Simultaneous longitudinal and VALE #2 Hil CJ. BA RC ALS AL AR KE KAR. 2013, 45(2):
+lateral flight control systems design for both passive and 202-208.
+active morphing TUAVs[J ]. Elektronika Ir Elektrotech- YIN M, LU Y P, HE Z. LPV modeling and robust gain
+nika, 2017, 23(5); 15-20. scheduling control of morphing aircraft[ J]. Journal of
+
+[70] NEAL D, AKLE B, HESSE T. Optimal flight control of Nanjing University of Aeronautics & Astronautics, 2013,
+an adaptive aircraft wing modeled by NeuroFuzzy tech- 45(2); 202-208 (in Chinese).
+niquesl C ]//Proceedings of the 2003 IEEE International [80] SHAOP Y HOU Z, MASH, et al. Structural robust
+Symposium on Intelligent Control. Piscataway: IEEE gain-schéuled PID control and application on a morphing
+Press, 2003; 364-370. fimQWAWLC]//2017 36th Chinese Control Conference
+
+[71] SVOBODA F, HROMCIK M, HENGSTER-MOVRIC pk -). Piscataway: IEEE Press, 2017; 3236-3241.
+
+K. Distributed state feedback control for aeroelastic mor- ee SHAO PY, WU J, WU CF, et al. Model and robust
+phing wing flutter supression[C]//2018 26th Mosier d- “7 gain-scheduled PID control of a bio-inspired morphing
+nean Conference on Control and Automation (MED). ee UAV based on LPV method[J]. Asian Journal of Con-
+cataway; IEEE Press, 2018; 575-580. rol, 2019, 21(4); 1681-1705
+
+[72] ABBASIS H, MAHMOOD A. Modeling fh and [82] BRN We. ETE. HE BA. EP Bie 2 BE NY AE PR AT 8
+control of a bio-inspired electromech mrantive’ for gust Fie OPE HT]. ee Abt 8 ot A AE AEAR, 2019, 4503);
+mitigation in flapping wing UAVAC] Neo 2nd Interna- 538-545.
+tional Conference on Communic! Cémputing and Dig- LIANG X H, WANG DONG C C Y. Robust adaptive
+ital systems (C-CODE) ye ay: IEEE Press, 2019: control for mor hing sige based on switching system
+195-200. ate [JJ]. Journal ES “University of Aeronautics and As-
+
+[73] 3. 58. 3EWH. bs AS UK AF BEE SRO ERE ronautics, 2089 45(3) ; 538-545 (in Chinese).
+
+(J). HEA SHE 5 MEI. 2015, 3207). 949-954, [83] Eg @ARQuN ae, 3 we Sa MR a AT BE
+WANG Q, WANG T, DONG CY, et al. Chained smooth a BH He 09. UB Tah KA AHR, 2013, 35(6):
+switching control for morphing aircraftLJ]. Control Theo- —_ Oy: 403.
+
+ry & Applications, 2015, 32(7): 949-954 (in Chinese). A 9 ‘WANG Q, YANG H C, DONG C Y. Switching LPV
+
+[74] WARE, WHA, Eh, HE. BAK KBE ent yy’ control of morphing aircraft based on overlapped parame-
+
+LPV #4i(J). ABTS FHA, 2015, 37¢ ys eS od ter areal J]. Journal of Shenyang University of Technolo-
+1353. gy» 2013, 35(6): 698-703 Cin Chinese).
+JIANG WL. DONG C Y. WANG T, et < out uous [84] WENN, LIU ZH, SUN Y, et al. Design of LPV-based
+smooth switching LPV control for woe gatyeraft(J]. sliding mode controller with finite time convergence for a
+Systems Engineering and Electronics“) + 37(6): 1347- morphing aircraft J]. International Journal of Aerospace
+1353 Cin Chinese). Engineering, 2017, 2017: 8426348.
+
+L75] YARK. WABA, Ea, He. AK RT aE ee LPV & [85] WENN, LIU ZH, ZHULP. Linear-parameter-varying-
+REPEC. Ped SRE, 2016, 3101): 66-72. based adaptive sliding mode control with bounded L2 gain
+JIANG WL, DONG C Y, WANG T, et al. Smooth performance for a morphing aircraftLJ ]. Proceedings of
+switching LPV robust control for morphing aircraft[LJ ]. the Institution of Mechanical Engineers, Part G; Journal
+Control and Decision, 2016, 31(1): 66-72 (in Chinese). of Aerospace Engineering, 2019, 233(5): 1847-1864.
+
+[76] JIANG WL, DONGC Y, WANG Q. A systematic meth- [86] WU Q, LIU ZH, LIUFN, et al. LPV-based self-adap-
+od of smooth switching LPV controllers design for a mor- tion integral sliding mode controller with - gain perform-
+phing aircraftL] ]. Chinese Journal of Aeronautics, 2015. ance for a morphing aircraftLJ }. IEEE Access, 7; 81515-
+28(6): 1640-1649. 81531.
+
+[77] YUET, WANG L X, AI J Q. Gain self-scheduled H.. [87] YU XZ, HEZ. Filter-based sliding model control for dis-
+control for morphing aircraft in the wing transition process tributed morphing wing structures_C ]//2016 35th Chinese
+based on an LPV model[J |. Chinese Journal of Aeronau- Control Conference (CCC). Piscataway: IEEE Press,
+
+527449-16
+
+© Was EF Fi
+
+http://hkxb.buaa.edu.c
+
+
+=== Page 17 ===
+a 2 2
+2016: 1067-1072. IEEE Press, 2020; 224-229.
+
+[88] YUE T. ZHANG X Y, WANG LX, et al. Flight dynam- [100] 48s" 3, TERK, HU. HL. BP RAL AK Le Pe il EY
+ic modeling and control for a telescopic wing morphing air- HBA]. KATA, 2010, 281); 29-31, 35.
+craft via asymmetric wing morphing[ J]. Aerospace Sci- LIG W, JIAQL, ZHANG WG, et al. Gain scheduling
+ence and Technology, 2017, 70: 328-338. method of aircraft control law in the large flight envelope
+
+[89] LIUJH, SHANJ Y. HU YS, et al. Optimal switching [JJ]. Flight Dynamics, 2010, 28(1); 29-31, 35 Cin Chi-
+control for morphing aircraft with aerodynamic uncertainty nese).
+
+[C]//2020 IEEE 16th International Conference on Control [101] RANMP, LIJ C, XIEL H. A new extended state ob-
+& Automation. Piscataway; IEEE Press, 2020; 1167- server for uncertain nonlinear systems[ J]. Automatica,
+1172. 2021, 131: 109772.
+
+[90] GONG LG, WANG Q, DONG C Y. Disturbance rejec- [102] RANMP, WANG Q, DONG C Y, et al. Active dis-
+tion control of morphing aircraft based on switched nonlin- turbance rejection control for uncertain time-delay nonlin-
+ear systems[J]. Nonlinear Dynamics, 2019, 96(2); 975- ear systenagl I. Automatica, 2020, 112: 108692.
+
+995. [103] RAN MP; WANG Q, DONG C Y. Active disturbance
+
+[91] WUKJ, ZHANG P X, WU H. A new control design for he Ohigi control for uncertain nonaffine-in-control non-
+a morphing UAV based on disturbance observer and com- 3 Ai}ear systems [J ]. IEEE Transactions on Automatic
+mand filtered backstepping techniques[ J]. Science China MD. 4control. 2017, 62(11): 5830-5836.
+
+Technological Sciences, 2019, 62(10); 1845-1853. . tN, val RAN M P, XIE LH. Adaptive observation-based effi-
+
+[92] WUZH, LU J C, RAJPUT J, et al. Adaptive me \>-” cient reinforcement learning for uncertain systems|[ J ].
+control based on high order integral chained diffe me) IEEE Transactions on Neural Networks and Learning
+for morphing aircraft J]. Mathematical mag ngi- Systems, 2021; 3070852.
+neering, 2015, 2015; 787931. te My \ a [105] LEE J, KIM Y. Neural network-based nonlinear dynam-
+
+[93] WUZH, LU J C, ZHOU Q, et a ffified adaptive ic inversion control of variable-span morphing aircraft
+neural dynamic surface control ‘fer \™ aircraft with (JJ. Proceedings of th pation of Mechanical Engi-
+input and output constgag XSI" onlinear Dynamics, neers, Part G: Joargal $A Nerospace Engineering, 2020,
+2017, 87(4): 2367-23 O ¢ 234(10): 162 RY? a
+
+[94] WU ZH, LUJC, SHY@®, et al. Robust adaptive neural [106] 4280). AC ATM. SF. AF aS Fa A IR
+control of morphing aircraft with prescribed performance Rr a He HOT PE ORE LI. hay SH] AAR.
+[JJ]. Mathematical Problems in Engineering, 2017, 2017: an {415 73-77, 85.
+
+1401427. ome XY IM Y, MA ZY, ZHOU J P, et al. Research on adap-
+
+[95] QIAO FX, SHIJ P. QU XB, et al. Adaptive back-step- A 9 * tive control method of variable-sweep wing aircraft based
+ping neural control for an embedded and tiltable V-tail\F yy’ on neural network[ J |. Journal of Projectiles, Rockets,
+morphing aircraft[ J]. International Journal of Co as, *” Missiles and Guidance, 2021, 41(5): 73-77, 85 Cin Chi-
+Automation and Systems, 2022, 20(2): 678-690. \ . nese).
+
+[96] GONG LG, WANG Q, DONG C Y, et p Pred ribed L107] BRR. GEM, TH. OE. FETE E24 OR AY Op Hh BRK oy ES
+performance control of morphing aig ased on TAK 5 ae PE il PL). Ps Hl Pe 4G ZA. 2018, 3508);
+switched nonlinear systems and reikdycement learning 1083-1091.
+
+[J]. Measurement and Control, 2019, 29(5-6); 608-624, LU Y, DONG C Y, WANG Q, et al. Control allocation
+
+[97] GONG LG, WANG Q, HUCH, et al. Switching con- for distributed driving morphing aircraft with integer con-
+trol of morphing aircraft based on Q-learning] |. Chinese straints[J ]. Control Theory & Applications, 2018, 35
+Journal of Aeronautics, 2020, 33(2): 672-687. (8); 1083-1091 (in Chinese).
+
+[98] LEEHN, KIMSH, KIM Y. Policy gradient-based inte- [108] YORK. BARA. Ew. SE. SEF PS Hil) Bc Wy — FS a KK
+gral reinforcement learning for optimal control design of 47 th A 8 He Hil LI J. de ae fot 2s Hi KR A HR. 2014, 40
+nonaffine morphing aircraft systems_C]//2020 28th Medi- (3); 355-359,
+terranean Conference on Control and Automation (MED). JIANG WL, DONG C Y, WANG T, et al. Fault toler-
+Piscataway: IEEE Press, 2020: 218-223. ant control based on control allocation for morphing air-
+
+[99] KIMSH, LEEHN, KIM Y. Continuous-time determin- craft model{J]. Journal of Beijing University of Aeronau-
+istic policy gradient-based controller for morphing aircraft tics and Astronautics, 2014, 40(3); 355-359 Cin Chi-
+without exploration| C ]//2020 28th Mediterranean Con- nese).
+ference on Control and Automation (MED). Piscataway: [109] HHA, Pe. WARK. Se. HEP PAR SBARR RMA
+
+527449-17
+
+© Wize ARE RB  http://hkxb.buaa.edu.c
+
+
+=== Page 18 ===
+m = S Hk
+
+BEA A ie A GH HE th (JJ. fot 8 AFH. 2015, 3606): Sinica, 2015, 36(6): 2047-2054 (in Chinese).
+2047-2054, [1lo] LIANG X H, WANG Q, XU B, et al. Back-stepping
+DONG C Y, LU Y, JIANG W L, et al. Fault tolerant fault-tolerant control for morphing aircraft based on
+control based on cuckoo search algorithm for a class of fixed-time observer[ J]. International Journal of Control,
+morphing aircraft[_J ]. Acta Aeronautica et Astronautica Automation and Systems, 2021, 19(12): 3924-3936.
+
+(Ema: FIT. REA)
+
+Research status and future development of morphing aircraft control
+technology
+
+RAN Maopeng"’ * , WANG Chengcai'’*, LIU Huahua', WANG Wei’ “KYU Jinhu'
+#
+
+1. School of Automation Science and Electrical Engineering . Berend nih Beijing 100191, China
+4
+2. China Academy of Electronics and Information Technology ; Beijing 0041, China
+
+Abstract: Morphing aircraft can adapt to the complex onvtgnehand mission requirements by changing the aerodynamic
+shape of the deformed structure. It has high covcionag aria and application value in military and civil fields. In this
+paper, the main research achievements and the latest research progress of the control technology of morphing aircraft are
+reviewed. Firstly, the background and sgh prorin aircraft control technology are briefly introduced. Secondly,
+the research results of deformation ak ewer control system modeling and attitude control technology are summa-
+
+a
+rized and analyzed. Finally, the impertakt r€ésearch directions in the control technology of meagecins aircraft are also dis-
+cussed. R
+
+* c re
+\ 7
+
+Keywords: morphing aheratt chat technology; deformation decision; control aes Modeling; attitude control
+Ed P aw
+?
+
+a
+t *
+> *s"
+< ‘}
+\ e
+Q) “
+‘8 .*
+a)
+
+Nt ye
+XN i
+y”
+AY
+\ nd
+e”
+
+Received: 2022-05-16; Revised: 2022-05-22; Accepted: 2022-06-20; Published online; 2022-06-28 17:45
+
+URL: https: //hkxb. buaa. edu. cn/CN/Y2022/V43/110/527449
+
+Foundation items; National Natural Sciente Foundation of China(61873295, 61833016); Beihang Young Top Talents Support Plan( YWF-
+22-L-1205)
+
+x Corresponding author. E-mail: ranmp@buaa. edu. cn
+
+527449-18
+
+© Wize ARE RB  http://hkxb.buaa.edu.c
+
+
+

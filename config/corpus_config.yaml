@@ -1,0 +1,37 @@
+corpus:
+  - id: D001
+    filename: 变体飞行器变形方式及气动布局设计关键技术研究进展_加水印.pdf
+    level: A
+    role: ontology_and_layout_core
+  - id: D002
+    filename: 变构飞行器控制技术发展现状与展望.pdf
+    level: A
+    role: control_core
+  - id: D003
+    filename: 空天变构飞行技术研究现状与未来发展研判_刘思佳.pdf
+    level: A
+    role: engineering_constraints_core
+  - id: D004
+    filename: 跨域变构飞行器变形方案设计及气动特性分析_安英韬.pdf
+    level: A
+    role: configuration_and_aerodynamic_core
+  - id: D005
+    filename: 跨域变构飞行器自学习模型预测姿态控制方法_贾正宇.pdf
+    level: A
+    role: control_algorithm_core
+  - id: D006
+    filename: 2018311055郭廷宇.pdf
+    level: B
+    role: monoplane_biplane_design_extension
+  - id: D007
+    filename: 论文-CJA.pdf
+    level: B
+    role: aerodynamic_driven_morphing_extension
+  - id: D008
+    filename: 国防科技著作精品译丛  变体飞行器与结构_14229129.pdf
+    level: C
+    role: terminology_and_structure_reference
+  - id: D009
+    filename: 空天变构飞行技术专栏序_包为民.pdf
+    level: C
+    role: background_reference

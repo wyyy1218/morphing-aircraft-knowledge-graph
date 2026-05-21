@@ -1,0 +1,58 @@
+# 关系优先级与互斥规则（数字越小优先级越高，与课程方案文档中的互斥表一致）
+relation_priority_levels:
+  - level: 1
+    types:
+      - adopts_morphing_mode
+      - uses_control_method
+      - driven_by
+      - validated_by
+  - level: 2
+    types:
+      - has_configuration
+      - has_part
+      - based_on_mechanism
+      - suitable_for_condition
+  - level: 3
+    types:
+      - improves_metric
+      - reduces_metric
+      - affects_metric
+  - level: 4
+    types:
+      - introduces_constraint
+      - solves_problem
+      - depends_on
+  - level: 5
+    types:
+      - compared_with
+      - has_trend
+  - level: 6
+    types:
+      - belongs_to
+      - is_a
+
+# 同一 (sentence_id, head_name, head_type, tail_name, tail_type) 下，下列关系类型组内至多保留一条
+mutual_exclusion_groups:
+  - types: [is_a, compared_with]
+    policy: by_priority_and_confidence
+  - types: [belongs_to, transforms_to]
+    policy: prefer_type
+    prefer: transforms_to
+  - types: [belongs_to, has_configuration]
+    policy: prefer_type
+    prefer: has_configuration
+  - types: [affects_metric, improves_metric]
+    policy: prefer_type
+    prefer: improves_metric
+  - types: [affects_metric, reduces_metric]
+    policy: prefer_type
+    prefer: reduces_metric
+  - types: [improves_metric, reduces_metric]
+    policy: by_priority_and_confidence
+  - types: [has_trend, adopts_morphing_mode, uses_control_method, driven_by, has_configuration, validated_by]
+    policy: drop_hierarchy_if_engineering
+    # 若同句同时出现 has_trend 与上列工程类关系，删除 has_trend
+    engineering_types: [adopts_morphing_mode, uses_control_method, driven_by, has_configuration, validated_by, has_part, based_on_mechanism, suitable_for_condition, improves_metric, reduces_metric, affects_metric]
+  - types: [belongs_to, is_a]
+    policy: prefer_type
+    prefer: is_a
